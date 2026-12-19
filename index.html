@@ -12,11 +12,9 @@
   <meta property="og:site_name" content="Dark Sky Systems LLC" />
   <meta property="og:title" content="Dark Sky Systems LLC — Defense Prime Teaming &amp; Rapid Hardware Engineering" />
   <meta property="og:description" content="Parametric CAD sprints ($1,500), 4K engineering renders ($350 / $600), and rapid hardware prototyping &amp; additive manufacturing ($130+), plus defense prime teaming. SAM.gov Active (UEI WG1JEKC2B5B6, CAGE 251P3)." />
-  <meta property="og:image" content="https://darksky.systems/assets/portfolio/hexacopter-deployed.svg" />
-  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Dark Sky Systems LLC — Defense Prime Teaming &amp; Rapid Hardware Engineering" />
   <meta name="twitter:description" content="Defense prime teaming and rapid hardware engineering: parametric CAD, 4K Cycles renders, and rapid hardware prototyping and additive manufacturing." />
-  <meta name="twitter:image" content="https://darksky.systems/assets/portfolio/hexacopter-deployed.svg" />
   <style>
     :root {
       --bg: #070a0f;
@@ -775,6 +773,85 @@
       .hero { padding: 36px 0 32px; }
       section.block { padding: 44px 0; }
     }
+    /* Capability card (hero right) */
+    .cap-card {
+      background: linear-gradient(160deg, #111a2a 0%, #0b111b 100%);
+      border: 1px solid var(--border-strong);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+    .cap-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(56, 189, 248, 0.06);
+    }
+    .cap-head h2 {
+      margin: 0;
+      font-size: 15px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      font-family: var(--mono);
+      color: var(--accent);
+    }
+    .cap-body { padding: 6px 20px 4px; }
+    .cap-row {
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 12px;
+      padding: 11px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+    }
+    .cap-row:last-child { border-bottom: none; }
+    .cap-k { color: var(--text-muted); font-weight: 600; }
+    .cap-v { color: var(--text); }
+    .cap-v strong { color: #f8fbff; font-family: var(--mono); }
+    .cap-foot { padding: 16px 20px 20px; border-top: 1px solid var(--border); }
+    .cap-foot .btn { width: 100%; }
+    .cap-note { margin: 10px 0 0; font-size: 12.5px; color: var(--text-dim); text-align: center; }
+    @media (max-width: 480px) { .cap-row { grid-template-columns: 1fr; gap: 2px; } }
+
+    /* Deliverables & process */
+    .proc-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .proc {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+    .proc-num {
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.08em;
+    }
+    .proc h3 { margin: 8px 0 6px; font-size: 17px; color: #f8fbff; }
+    .proc p { margin: 0; font-size: 13.5px; color: var(--text-muted); line-height: 1.5; }
+    .teaming-band {
+      margin-top: 22px;
+      display: grid;
+      grid-template-columns: 1.4fr 0.6fr;
+      gap: 20px;
+      align-items: center;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+    }
+    .teaming-band h3 { margin: 0 0 6px; font-size: 18px; color: #f8fbff; }
+    .teaming-band p { margin: 0; font-size: 14px; color: var(--text-muted); }
+    @media (max-width: 980px) { .proc-grid { grid-template-columns: repeat(2, 1fr); } .teaming-band { grid-template-columns: 1fr; } }
+    @media (max-width: 640px) { .proc-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
@@ -806,7 +883,7 @@
       </a>
       <nav class="nav-links" aria-label="Primary">
         <a href="#top">Defense Teaming</a>
-        <a href="#renders">Renders</a>
+        <a href="#capabilities">Capabilities</a>
         <a href="#services">Engineering Services</a>
         <a href="#inquiry">Quote &amp; Deposit</a>
         <a href="/shop/">Hardware Catalog</a>
@@ -824,7 +901,7 @@
             <div class="eyebrow">Defense Prime Teaming · Rapid Hardware Engineering</div>
             <h1>Dark Sky Systems LLC — Defense Prime Teaming &amp; Rapid Hardware Engineering</h1>
             <p class="hero-sub">
-              Parametric CAD, 4K engineering renders, and rapid hardware prototyping &amp; additive manufacturing from one in-house workflow, plus defense prime teaming backed by our in-house tactical UAS and modular non-kinetic payload engineering portfolio.
+              Parametric CAD, 4K engineering renders, and rapid hardware prototyping &amp; additive manufacturing from one in-house workflow, plus defense prime teaming as a SAM.gov Active small business partner for maritime and tactical hardware engineering, mechanical packaging, and rapid prototyping.
             </p>
             <ul class="hero-offers" aria-label="Engineering services and registration">
               <li><a href="#services"><strong>$1,500</strong>Parametric CAD Sprints</a></li>
@@ -838,199 +915,65 @@
             </div>
           </div>
 
-          <div class="hero-media">
-            <img
-              src="/assets/portfolio/hexacopter-deployed.svg"
-              alt="Dark Sky in-house 6-arm maritime ISR airframe deployed with octagonal hub, raised GNSS radome, Hadron 640R EO/IR turret, and four horizontal non-kinetic drop pods"
-              width="1600"
-              height="900"
-              data-zoom-title="6-Arm Maritime ISR Airframe — Deployed Configuration (1,457.2 mm rotor-tip span)"
-            />
-            <div class="hero-media-cap">
-              <span>In-house tactical UAS portfolio · Blender Cycles render straight from parametric CAD</span>
-              <code>11/11 CAD Gates · 26/26 Checks (±0.5 mm)</code>
+<aside class="cap-card" aria-label="Active capabilities and credentials">
+            <div class="cap-head">
+              <h2>Active Capabilities &amp; Credentials</h2>
+              <span class="sam-pill">SAM.gov Active</span>
             </div>
-          </div>
+            <div class="cap-body">
+              <div class="cap-row"><span class="cap-k">Legal Entity</span><span class="cap-v"><strong>Dark Sky Systems LLC</strong> · trade name Dark Sky</span></div>
+              <div class="cap-row"><span class="cap-k">Registration</span><span class="cap-v">Texas LLC · SOS <strong>806750312</strong></span></div>
+              <div class="cap-row"><span class="cap-k">Federal IDs</span><span class="cap-v">UEI <strong>WG1JEKC2B5B6</strong> · CAGE <strong>251P3</strong></span></div>
+              <div class="cap-row"><span class="cap-k">Service Tiers</span><span class="cap-v">CAD sprints <strong>$1,500</strong> · 4K renders <strong>$350 / $600</strong> · prototyping <strong>$130+</strong></span></div>
+              <div class="cap-row"><span class="cap-k">Deliverables</span><span class="cap-v">STEP / STL CAD files · 4K PNG render masters · engineering packages</span></div>
+              <div class="cap-row"><span class="cap-k">Engagement</span><span class="cap-v">Signed SOW · 50% deposit, 50% on delivery · ACH, wire, or check</span></div>
+            </div>
+            <div class="cap-foot">
+              <a class="btn btn-primary" href="#inquiry" data-select-track="Defense Prime Teaming & Government Inquiry">Start a Teaming or Quote Inquiry</a>
+              <p class="cap-note">Technical capability briefings available under NDA or by direct inquiry.</p>
+            </div>
+          </aside>
         </div>
 
-        <!-- KPI Strip -->
-        <div class="kpi-grid">
-          <div class="kpi">
-            <div class="kpi-val">60.21 min</div>
-            <div class="kpi-lbl">Modeled Base ISR Hover</div>
-            <div class="kpi-note">Pre-test analytical · 80% of 648.0 Wh usable (6,484.6 g AUW)</div>
-          </div>
-          <div class="kpi">
-            <div class="kpi-val">6-Motor</div>
-            <div class="kpi-lbl">Single-Motor-Out Margin</div>
-            <div class="kpi-note">Continuous 4-motor zero-yaw hover up to 13,012 g modeled</div>
-          </div>
-          <div class="kpi">
-            <div class="kpi-val">4× Pods</div>
-            <div class="kpi-lbl">Non-Kinetic Horizontal Rack</div>
-            <div class="kpi-note">175.9 mL each · resupply canisters, sensors &amp; maritime beacons</div>
-          </div>
-          <div class="kpi">
-            <div class="kpi-val">16 Weeks</div>
-            <div class="kpi-lbl">TRL 3 → TRL 6 Path</div>
-            <div class="kpi-note">44-line BOM (0 discrepancies) · 8 Qidi Plus4 plates staged</div>
-          </div>
-        </div>
-
-        <!-- Honest Maturity Banner -->
-        <div class="honesty-banner" role="note">
-          <div>
-            <strong>Honest TRL 3 Status:</strong> Every endurance and motor-out figure on this page is a pre-test analytical estimate. No aircraft from this portfolio has been built or flown yet. Dark Sky Systems LLC holds finalized parametric CAD passing 11/11 automated CAD gates and 26/26 visual precision checks (±0.5 mm), a reconciled 44-line BOM with 0 discrepancies, and 8 sliced Qidi Plus4 print plates (16 STLs, 36 instances, 1,152.90 g PA6-CF &amp; TPU 95A). We are seeking defense prime teaming and government program partners to execute the 16-week TRL 3 → TRL 6 build and maritime test plan.
-          </div>
-        </div>
       </div>
     </section>
 
-    <!-- PORTFOLIO GALLERY & ENGINEERING SPECS -->
-    <section class="block" id="renders">
+    <!-- ENGINEERING DELIVERABLES & PROCESS -->
+    <section class="block" id="capabilities">
       <div class="wrap">
         <div class="sec-head">
-          <div class="sec-kicker">In-House Tactical UAS &amp; Modular Payload Engineering Portfolio</div>
-          <h2>Six Angles of Our 6-Arm Maritime ISR Airframe &amp; Modular Non-Kinetic Payload Bay</h2>
-          <p class="sec-desc">Every image below is rendered in Blender Cycles directly from Dark Sky's verified parametric CAD baseline — zero stock photography, zero concept retouching. Click any render to inspect full-frame.</p>
+          <div class="sec-kicker">Engineering Deliverables &amp; Process</div>
+          <h2>One Clear Path From Requirements to Engineering Deliverables</h2>
+          <p class="sec-desc">Every engagement starts with a written scope and a signed statement of work, so deliverables, formats, and timing are agreed before work begins.</p>
         </div>
-
-        <div class="gallery-grid">
-          <article class="gal-card">
-            <img src="/assets/portfolio/hexacopter-deployed.svg" alt="Deployed 6-arm maritime ISR airframe isometric render" width="1600" height="900" loading="lazy" data-zoom-title="6-Arm Maritime ISR Airframe, Deployed — 1,457.2 mm rotor-tip span, octagonal hub, raised Ø160 mm GNSS radome" />
-            <div class="gal-body">
-              <h3 class="gal-title">Deployed Maritime ISR Configuration</h3>
-              <p class="gal-cap">Six carbon-fiber arms on CNC 7075-T6 cam hinges, octagonal central hub, raised Ø160 mm GNSS radome, and wide carbon A-frame landing gear.</p>
-            </div>
+        <div class="proc-grid">
+          <article class="proc">
+            <div class="proc-num">STEP 01 · SCOPE</div>
+            <h3>Inquiry &amp; Scope</h3>
+            <p>Send your requirements or existing CAD through the intake form. We confirm scope, deliverable formats, and target timeline in a written quote.</p>
           </article>
-
-          <article class="gal-card">
-            <img src="/assets/portfolio/hexacopter-folded.svg" alt="Folded 6-arm maritime ISR airframe transport envelope render" width="1280" height="720" loading="lazy" data-zoom-title="6-Arm Maritime ISR Airframe, Folded — 1,407.6 × 565.3 × 384.0 mm compact RHIB/deck envelope" />
-            <div class="gal-body">
-              <h3 class="gal-title">Folded Transport Envelope (565.3 mm Width)</h3>
-              <p class="gal-cap">Folds to 1,407.6 × 565.3 × 384.0 mm for single-operator stowage and rapid launch from a RHIB or steel deck.</p>
-            </div>
+          <article class="proc">
+            <div class="proc-num">STEP 02 · AGREEMENT</div>
+            <h3>SOW &amp; 50% Deposit</h3>
+            <p>Work starts after SOW execution and receipt of the 50% deposit by ACH, wire, or check, payable to Dark Sky Systems LLC.</p>
           </article>
-
-          <article class="gal-card">
-            <img src="/assets/portfolio/hexacopter-rear.svg" alt="Rear three-quarter view of the 6-arm maritime ISR airframe showing ventral bay and 4 horizontal drop pods" width="1280" height="720" loading="lazy" data-zoom-title="6-Arm Maritime ISR Airframe, Rear 3/4 — Rear marine bulkhead, underslung battery bay, and 4-station non-kinetic belly rack" />
-            <div class="gal-body">
-              <h3 class="gal-title">Rear 3/4 &amp; Modular Ventral Rail</h3>
-              <p class="gal-cap">Tool-less ventral dovetail rail and Glenair 805 ZNU marine bulkhead swap between a comms relay pod, passive RF receiver, or the 4-station non-kinetic rack.</p>
-            </div>
+          <article class="proc">
+            <div class="proc-num">STEP 03 · ENGINEERING</div>
+            <h3>Design, Render &amp; Prototype Prep</h3>
+            <p>Parametric CAD, 4K engineering renders, and prototype preparation for custom enclosures, mounts, brackets, fixtures, and engineering-grade composite and polymer parts.</p>
           </article>
-
-          <article class="gal-card">
-            <img src="/assets/portfolio/payload-bay-belly.svg" alt="Belly close-up of the modular non-kinetic payload bay with Hadron 640R turret, battery cartridge, and 4 horizontal non-kinetic drop pods" width="1280" height="720" loading="lazy" data-zoom-title="Belly Loadout — 12S3P quick-swap battery cartridge, Hadron 640R turret, and 4 side-by-side non-kinetic drop pods" />
-            <div class="gal-body">
-              <h3 class="gal-title">Loaded 4-Station Non-Kinetic Belly Rack</h3>
-              <p class="gal-cap">Four horizontal finned pods point nose-forward on a removable center-crossbar rack beneath the quick-swap 12S3P battery and EO/IR turret.</p>
-            </div>
-          </article>
-
-          <article class="gal-card">
-            <img src="/assets/portfolio/payload-bay-hero.svg" alt="Exploded 4K render of non-kinetic horizontal drop pod with twist-lock bayonet nose and O-ring seal" width="1280" height="720" loading="lazy" data-zoom-title="Non-Kinetic Drop Pod Exploded — 180.0 mm × Ø46.0 mm body, 30° twist-lock bayonet nose, O-ring face seal" />
-            <div class="gal-body">
-              <h3 class="gal-title">Bayonet Nose &amp; O-Ring Seal (Exploded)</h3>
-              <p class="gal-cap">180.0 mm length × Ø46.0 mm body with a push-and-twist 30° bayonet nose cone and O-ring face seal for splash-resistant maritime resupply.</p>
-            </div>
-          </article>
-
-          <article class="gal-card">
-            <img src="/assets/portfolio/payload-bay-cutaway.svg" alt="Axial cutaway render of non-kinetic horizontal drop pod showing 175.9 mL internal payload volume" width="1280" height="720" loading="lazy" data-zoom-title="Non-Kinetic Drop Pod Cutaway — 175.9 mL internal volume for resupply canisters, unattended sensors, or maritime marker beacons" />
-            <div class="gal-body">
-              <h3 class="gal-title">175.9 mL Non-Kinetic Payload Cutaway</h3>
-              <p class="gal-cap">Internal chamber sized for resupply canisters, unattended sensors, and maritime marker beacons. Strictly non-kinetic — zero energetic or combat payloads.</p>
-            </div>
+          <article class="proc">
+            <div class="proc-num">STEP 04 · DELIVERY</div>
+            <h3>Deliverables &amp; Balance</h3>
+            <p>Receive STEP / STL files, 4K PNG render masters, or engineering packages. The 50% balance is due on delivery.</p>
           </article>
         </div>
-
-        <!-- Spec Table + 16-Week Roadmap -->
-        <div class="two-col">
-          <div class="panel">
-            <h3>6-Arm Maritime ISR Airframe: Baseline Architecture &amp; Modeled Performance</h3>
-            <table class="spec-tbl">
-              <tbody>
-                <tr>
-                  <th>Airframe</th>
-                  <td>6-arm folding hexacopter; octagonal central hub; CNC 7075-T6 cam hinges <span class="basis-tag">CAD</span></td>
-                </tr>
-                <tr>
-                  <th>Deployed / Folded</th>
-                  <td>1,457.2 mm rotor-tip span · 1,407.6 × 565.3 × 384.0 mm folded <span class="basis-tag">CAD</span></td>
-                </tr>
-                <tr>
-                  <th>Base ISR AUW &amp; Hover</th>
-                  <td>6,484.6 g · <strong>60.21 min modeled hover</strong> (80% of 648.0 Wh usable) <span class="basis-tag">Analytical</span></td>
-                </tr>
-                <tr>
-                  <th>Payload Hover Trades</th>
-                  <td>Empty rack: 57.50 min (6,747.4 g) · +1 kg: 48.72 min · +2 kg: 41.59 min · +3 kg: 36.27 min <span class="basis-tag">Analytical</span></td>
-                </tr>
-                <tr>
-                  <th>Propulsion &amp; Redundancy</th>
-                  <td>6× Vertiq 60-08 G2 300Kv (USA, integrated ESC) + Mejzlik 18×6 props; 4-motor zero-yaw hover up to 13,012 g (9,639 g at 1.35× flare) <span class="basis-tag">BOM / Analytical</span></td>
-                </tr>
-                <tr>
-                  <th>Battery</th>
-                  <td>Quick-swap underslung 12S3P Amprius SA112 cartridge (810 Wh nominal / 648.0 Wh usable) <span class="basis-tag">BOM</span></td>
-                </tr>
-                <tr>
-                  <th>EO/IR Sensor</th>
-                  <td>Teledyne FLIR Hadron 640R (640×512 radiometric LWIR + 64 MP EO) on Gremsy G-Hadron 3-axis quick-release turret <span class="basis-tag">BOM</span></td>
-                </tr>
-                <tr>
-                  <th>Compute &amp; Contested Nav</th>
-                  <td>ModalAI VOXL 2 (PX4 + dual ModalAI M0166 VIO), ARK G5 P8 (Septentrio mosaic-G5 P8 AIM+) in raised Ø160 mm radome, LightWare LW20/C lidar <span class="basis-tag">Design</span></td>
-                </tr>
-                <tr>
-                  <th>Comms &amp; Maritime</th>
-                  <td>Doodle Labs Helix MIMO mesh, ELRS 915, Aura 5.8 GHz analog backup; IP45 target (IEC 60529 pending); E-glass galvanic isolation <span class="basis-tag">Design</span></td>
-                </tr>
-                <tr>
-                  <th>Component Sourcing</th>
-                  <td>VOXL 2, Hadron 640R, and Helix are Blue UAS listed; Vertiq 60-08 G2 is USA-made. Per-line COO letters close prior to any aircraft-level NDAA claim.</td>
-                </tr>
-              </tbody>
-            </table>
+        <div class="teaming-band">
+          <div>
+            <h3>Defense Prime Teaming &amp; Government Inquiry</h3>
+            <p>Dark Sky Systems LLC is a SAM.gov Active Texas small business (UEI WG1JEKC2B5B6 · CAGE 251P3) available as a teaming partner for maritime and tactical hardware engineering, parametric CAD, mechanical packaging, and rapid prototyping. Technical capability briefings are available under NDA or by direct inquiry.</p>
           </div>
-
-          <div class="panel">
-            <h3>16-Week TRL 3 → TRL 6 Execution Plan</h3>
-            <div class="roadmap">
-              <div class="phase">
-                <div class="phase-top">
-                  <span class="phase-wk">WEEKS 0 – 4</span>
-                  <span class="phase-exit">Bench &amp; Structural Gate</span>
-                </div>
-                <p>Print 8-plate PA6-CF/TPU airframe, drop pods, and PA12 flight radome; CNC 7075 hinges; thrust-stand map, weigh-in, 45 °C thermal soak, and 1 m drop test.</p>
-              </div>
-              <div class="phase">
-                <div class="phase-top">
-                  <span class="phase-wk">WEEKS 4 – 8</span>
-                  <span class="phase-exit">Hover &amp; Motor-Out Gate</span>
-                </div>
-                <p>First-article assembly, tethered and free hover, PX4 hexacopter and single-motor-out mixer tuning, gimbal stabilization, and VIO/lidar integration.</p>
-              </div>
-              <div class="phase">
-                <div class="phase-top">
-                  <span class="phase-wk">WEEKS 8 – 12</span>
-                  <span class="phase-exit">Maritime Flight Qual</span>
-                </div>
-                <p>Base ISR and payload-rack endurance hovers, over-water GNSS-off hold, ATAK/CoT bridge, comms relay range, and IEC 60529 IP45 ingress testing.</p>
-              </div>
-              <div class="phase">
-                <div class="phase-top">
-                  <span class="phase-wk">WEEKS 12 – 16</span>
-                  <span class="phase-exit">TRL 6 Exit</span>
-                </div>
-                <p>Build Units 2 and 3, train two operators, and assemble the Blue UAS / NDAA compliance package for three flight-ready maritime units.</p>
-              </div>
-            </div>
-            <div style="margin-top: 16px;">
-              <a class="btn btn-primary" style="width: 100%;" href="#inquiry" data-select-track="Defense Prime Teaming & Government Inquiry">Request a Defense Teaming Brief</a>
-            </div>
-          </div>
+          <a class="btn btn-primary" href="#inquiry" data-select-track="Defense Prime Teaming & Government Inquiry">Request a Teaming Briefing</a>
         </div>
       </div>
     </section>
@@ -1041,7 +984,7 @@
         <div class="sec-head">
           <div class="sec-kicker">Paid Engineering Services · One Parametric Source</div>
           <h2>From Parametric CAD to 4K Renders &amp; Rapid Hardware Prototyping</h2>
-          <p class="sec-desc">Hardware teams lose time handing designs across separate CAD contractors, visualization studios, and print bureaus. Dark Sky Systems LLC runs all three steps from one parametric model — built on the same workflow behind our in-house tactical UAS portfolio.</p>
+          <p class="sec-desc">Hardware teams lose time handing designs across separate CAD contractors, visualization studios, and print bureaus. Dark Sky Systems LLC runs all three steps from one parametric model — built on one consistent in-house workflow.</p>
         </div>
 
         <div class="compliance-note-bar">
@@ -1096,7 +1039,7 @@
               <div class="svc-price">$130+ <span>commercial minimum</span></div>
               <ul class="svc-list">
                 <li>Custom enclosures, mounts, brackets, fixtures, and engineering-grade composite and polymer parts.</li>
-                <li>Material examples include carbon-fiber nylon (PA6-CF) and flexible polymers (TPU 95A), sliced and prepared on our Qidi Plus4 (305 × 305 × 280 mm, 0.4 mm hardened nozzle) with printability audits.</li>
+                <li>Material examples include carbon-fiber nylon (PA6-CF) and flexible polymers (TPU 95A), prepared with printability audits.</li>
                 <li>Watertight mesh verification, bed fit, support planning, and plate manifests with mass &amp; print-time estimates.</li>
                 <li>Typical commercial tiers: $130+ minimum · $175 medium (~200 g) · $425 large (~600 g).</li>
               </ul>
@@ -1237,7 +1180,7 @@
           <h4>Primary Tracks</h4>
           <ul class="footer-links">
             <li><a href="#teaming">Defense Prime Teaming</a></li>
-            <li><a href="#renders">Tactical UAS Engineering Portfolio</a></li>
+            <li><a href="#capabilities">Engineering Deliverables &amp; Process</a></li>
             <li><a href="#services">Parametric CAD &amp; Render Services</a></li>
             <li><a href="#inquiry">Quote &amp; 50%-Deposit Intake</a></li>
           </ul>
@@ -1254,21 +1197,10 @@
       </div>
       <div class="footer-bottom">
         <span>© 2026 Dark Sky Systems LLC (trade name Dark Sky). All rights reserved.</span>
-        <span>Our tactical UAS portfolio is strictly non-kinetic (TRL 3 pre-test analytical). All hardware receivers in /shop/ are receive-only.</span>
+        <span>All hardware receivers in /shop/ are receive-only.</span>
       </div>
     </div>
   </footer>
-
-  <!-- Lightbox Modal -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Render viewer">
-    <div class="lightbox-inner">
-      <img id="lbImg" src="" alt="" />
-      <div class="lightbox-bar">
-        <span id="lbCap"></span>
-        <button class="lightbox-close" id="lbClose" type="button">Close</button>
-      </div>
-    </div>
-  </div>
 
   <script>
     (function () {
@@ -1282,25 +1214,6 @@
           }
         });
       });
-
-      // Lightbox for renders
-      var lb = document.getElementById("lightbox");
-      var lbImg = document.getElementById("lbImg");
-      var lbCap = document.getElementById("lbCap");
-      var lbClose = document.getElementById("lbClose");
-
-      document.querySelectorAll("[data-zoom-title]").forEach(function (img) {
-        img.addEventListener("click", function () {
-          lbImg.src = img.getAttribute("src");
-          lbImg.alt = img.getAttribute("alt") || "";
-          lbCap.textContent = img.getAttribute("data-zoom-title") || "";
-          lb.classList.add("open");
-        });
-      });
-      function closeLb() { lb.classList.remove("open"); }
-      lbClose.addEventListener("click", closeLb);
-      lb.addEventListener("click", function (e) { if (e.target === lb) closeLb(); });
-      document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeLb(); });
 
       // Quote & 50%-Deposit Intake Brief Generator
       var form = document.getElementById("quoteForm");
