@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Wally-1 v4 Maritime ISR Hexacopter &amp; Engineering Services | Dark Sky Systems LLC</title>
-  <meta name="description" content="Dark Sky Systems LLC (trade name Dark Sky): Wally-1 v4 six-arm folding maritime ISR hexacopter (60.21 min modeled hover, TRL 3 to TRL 6), custom parametric CAD sprints, 4K Blender Cycles renders, and commercial PA6-CF prototyping. SAM.gov Active (UEI WG1JEKC2B5B6, CAGE 251P3)." />
+  <title>Dark Sky Systems LLC — Defense Prime Teaming &amp; Rapid Hardware Engineering</title>
+  <meta name="description" content="Dark Sky Systems LLC (trade name Dark Sky): defense prime teaming and rapid hardware engineering — parametric CAD sprints ($1,500), 4K engineering renders ($350 / $600), and rapid hardware prototyping &amp; additive manufacturing ($130+). SAM.gov Active (UEI WG1JEKC2B5B6, CAGE 251P3)." />
   <link rel="canonical" href="https://darksky.systems/" />
   <link rel="icon" href="/favicon.ico" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://darksky.systems/" />
   <meta property="og:site_name" content="Dark Sky Systems LLC" />
-  <meta property="og:title" content="Wally-1 v4 Maritime ISR Hexacopter &amp; Engineering Services | Dark Sky Systems LLC" />
-  <meta property="og:description" content="One-operator maritime ISR hexacopter (60.21 min modeled hover, 6-motor redundancy, 4 non-kinetic drop pods, 16-week TRL 3 to TRL 6 path) plus parametric CAD, 4K Cycles renders, and commercial PA6-CF prototyping." />
-  <meta property="og:image" content="https://darksky.systems/assets/wally1/wally1-deployed.svg" />
+  <meta property="og:title" content="Dark Sky Systems LLC — Defense Prime Teaming &amp; Rapid Hardware Engineering" />
+  <meta property="og:description" content="Parametric CAD sprints ($1,500), 4K engineering renders ($350 / $600), and rapid hardware prototyping &amp; additive manufacturing ($130+), plus defense prime teaming. SAM.gov Active (UEI WG1JEKC2B5B6, CAGE 251P3)." />
+  <meta property="og:image" content="https://darksky.systems/assets/portfolio/hexacopter-deployed.svg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Wally-1 v4 Maritime ISR Hexacopter &amp; Engineering Services | Dark Sky Systems LLC" />
-  <meta name="twitter:description" content="Wally-1 v4 maritime ISR hexacopter defense prime teaming plus custom parametric CAD, 4K Cycles renders, and commercial PA6-CF prototyping." />
-  <meta name="twitter:image" content="https://darksky.systems/assets/wally1/wally1-deployed.svg" />
+  <meta name="twitter:title" content="Dark Sky Systems LLC — Defense Prime Teaming &amp; Rapid Hardware Engineering" />
+  <meta name="twitter:description" content="Defense prime teaming and rapid hardware engineering: parametric CAD, 4K Cycles renders, and rapid hardware prototyping and additive manufacturing." />
+  <meta name="twitter:image" content="https://darksky.systems/assets/portfolio/hexacopter-deployed.svg" />
   <style>
     :root {
       --bg: #070a0f;
@@ -241,8 +241,11 @@
     }
     .hero-media img {
       width: 100%;
-      aspect-ratio: 16 / 9;
-      object-fit: cover;
+      height: auto;
+      aspect-ratio: 16 / 10;
+      object-fit: contain;
+      object-position: center;
+      background: #c0c1c3;
       cursor: zoom-in;
     }
     .hero-media-cap {
@@ -262,6 +265,29 @@
       font-size: 11.5px;
       color: var(--accent);
     }
+
+    /* Hero service chips */
+    .hero-offers {
+      list-style: none;
+      margin: 0 0 22px;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .hero-offers li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.35;
+    }
+    .hero-offers strong { display: block; color: #f8fbff; font-family: var(--mono); font-size: 16px; }
+    .hero-offers a { color: inherit; }
+    .hero-offers a:hover { text-decoration: none; }
+    @media (max-width: 420px) { .hero-offers { grid-template-columns: 1fr; } }
 
     /* KPI Strip */
     .kpi-grid {
@@ -358,8 +384,9 @@
     .gal-card:hover { border-color: var(--accent); transform: translateY(-2px); }
     .gal-card img {
       width: 100%;
+      height: auto;
       aspect-ratio: 16 / 9;
-      object-fit: cover;
+      object-fit: contain;
       cursor: zoom-in;
       background: #0b0f17;
     }
@@ -778,43 +805,49 @@
         <span>Dark Sky Systems LLC</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="#wally1">Wally-1 v4</a>
+        <a href="#top">Defense Teaming</a>
         <a href="#renders">Renders</a>
         <a href="#services">Engineering Services</a>
         <a href="#inquiry">Quote &amp; Deposit</a>
         <a href="/shop/">Hardware Catalog</a>
       </nav>
-      <a class="nav-cta" href="#inquiry" data-select-track="Wally-1 v4 Defense Prime Teaming & Government Inquiry">Teaming &amp; Quotes</a>
+      <a class="nav-cta" href="#inquiry" data-select-track="Defense Prime Teaming & Government Inquiry">Teaming &amp; Quotes</a>
     </div>
   </header>
 
   <main id="top">
-    <!-- SECTION 1: HERO — WALLY-1 v4 -->
-    <section class="hero" id="wally1">
+    <!-- SECTION 1: HERO — DEFENSE PRIME TEAMING & RAPID HARDWARE ENGINEERING -->
+    <section class="hero" id="teaming">
       <div class="wrap">
         <div class="hero-grid">
           <div>
-            <div class="eyebrow">Wally-1 v4 · 6-Arm Tactical Maritime ISR Hexacopter</div>
-            <h1>One-Operator Maritime ISR Hexacopter, Ready for a Teaming Partner</h1>
+            <div class="eyebrow">Defense Prime Teaming · Rapid Hardware Engineering</div>
+            <h1>Dark Sky Systems LLC — Defense Prime Teaming &amp; Rapid Hardware Engineering</h1>
             <p class="hero-sub">
-              Wally-1 v4 pairs an octagonal central hub, <strong>60.21-minute modeled Base ISR hover</strong>, <strong>6-motor redundancy</strong>, and <strong>4 strictly non-kinetic horizontal drop pods</strong> on an audited <strong>16-week path from TRL 3 to TRL 6</strong>.
+              Parametric CAD, 4K engineering renders, and rapid hardware prototyping &amp; additive manufacturing from one in-house workflow, plus defense prime teaming backed by our in-house tactical UAS and modular non-kinetic payload engineering portfolio.
             </p>
+            <ul class="hero-offers" aria-label="Engineering services and registration">
+              <li><a href="#services"><strong>$1,500</strong>Parametric CAD Sprints</a></li>
+              <li><a href="#services"><strong>$350 / $600</strong>4K Engineering Renders</a></li>
+              <li><a href="#services"><strong>$130+</strong>Rapid Hardware Prototyping &amp; Additive Manufacturing</a></li>
+              <li><strong>SAM.gov Active</strong>UEI WG1JEKC2B5B6 · CAGE 251P3</li>
+            </ul>
             <div class="cta-row">
-              <a class="btn btn-primary" href="#inquiry" data-select-track="Wally-1 v4 Defense Prime Teaming & Government Inquiry">Defense Prime Teaming &amp; Gov Inquiry</a>
+              <a class="btn btn-primary" href="#inquiry" data-select-track="Defense Prime Teaming & Government Inquiry">Defense Prime Teaming &amp; Gov Inquiry</a>
               <a class="btn btn-secondary" href="#services">Paid CAD, 4K Renders &amp; Prototyping</a>
             </div>
           </div>
 
           <div class="hero-media">
             <img
-              src="/assets/wally1/wally1-deployed.svg"
-              alt="Wally-1 v4 six-arm folding maritime ISR hexacopter deployed with octagonal hub, raised GNSS radome, Hadron 640R EO/IR turret, and four horizontal non-kinetic drop pods"
+              src="/assets/portfolio/hexacopter-deployed.svg"
+              alt="Dark Sky in-house 6-arm maritime ISR airframe deployed with octagonal hub, raised GNSS radome, Hadron 640R EO/IR turret, and four horizontal non-kinetic drop pods"
               width="1600"
               height="900"
-              data-zoom-title="Wally-1 v4 — Deployed Hexacopter Configuration (1,457.2 mm rotor-tip span)"
+              data-zoom-title="6-Arm Maritime ISR Airframe — Deployed Configuration (1,457.2 mm rotor-tip span)"
             />
             <div class="hero-media-cap">
-              <span>Wally-1 v4.0-final · Blender Cycles render straight from parametric CAD</span>
+              <span>In-house tactical UAS portfolio · Blender Cycles render straight from parametric CAD</span>
               <code>11/11 CAD Gates · 26/26 Checks (±0.5 mm)</code>
             </div>
           </div>
@@ -847,24 +880,24 @@
         <!-- Honest Maturity Banner -->
         <div class="honesty-banner" role="note">
           <div>
-            <strong>Honest TRL 3 Status:</strong> Every endurance and motor-out figure on this page is a pre-test analytical estimate. No Wally-1 aircraft has been built or flown yet. Dark Sky Systems LLC holds finalized parametric CAD passing 11/11 automated CAD gates and 26/26 visual precision checks (±0.5 mm), a reconciled 44-line BOM with 0 discrepancies, and 8 sliced Qidi Plus4 print plates (16 STLs, 36 instances, 1,152.90 g PA6-CF &amp; TPU 95A). We are seeking defense prime teaming and government program partners to execute the 16-week TRL 3 → TRL 6 build and maritime test plan.
+            <strong>Honest TRL 3 Status:</strong> Every endurance and motor-out figure on this page is a pre-test analytical estimate. No aircraft from this portfolio has been built or flown yet. Dark Sky Systems LLC holds finalized parametric CAD passing 11/11 automated CAD gates and 26/26 visual precision checks (±0.5 mm), a reconciled 44-line BOM with 0 discrepancies, and 8 sliced Qidi Plus4 print plates (16 STLs, 36 instances, 1,152.90 g PA6-CF &amp; TPU 95A). We are seeking defense prime teaming and government program partners to execute the 16-week TRL 3 → TRL 6 build and maritime test plan.
           </div>
         </div>
       </div>
     </section>
 
-    <!-- WALLY-1 v4 RENDER GALLERY & ENGINEERING SPECS -->
+    <!-- PORTFOLIO GALLERY & ENGINEERING SPECS -->
     <section class="block" id="renders">
       <div class="wrap">
         <div class="sec-head">
-          <div class="sec-kicker">Verified Parametric CAD Renders</div>
-          <h2>Six Angles Straight from the Wally-1 v4.0-Final Model</h2>
+          <div class="sec-kicker">In-House Tactical UAS &amp; Modular Payload Engineering Portfolio</div>
+          <h2>Six Angles of Our 6-Arm Maritime ISR Airframe &amp; Modular Non-Kinetic Payload Bay</h2>
           <p class="sec-desc">Every image below is rendered in Blender Cycles directly from Dark Sky's verified parametric CAD baseline — zero stock photography, zero concept retouching. Click any render to inspect full-frame.</p>
         </div>
 
         <div class="gallery-grid">
           <article class="gal-card">
-            <img src="/assets/wally1/wally1-deployed.svg" alt="Wally-1 v4 deployed 6-arm hexacopter isometric render" width="1600" height="900" loading="lazy" data-zoom-title="Wally-1 v4 Deployed — 1,457.2 mm rotor-tip span, octagonal hub, raised Ø160 mm GNSS radome" />
+            <img src="/assets/portfolio/hexacopter-deployed.svg" alt="Deployed 6-arm maritime ISR airframe isometric render" width="1600" height="900" loading="lazy" data-zoom-title="6-Arm Maritime ISR Airframe, Deployed — 1,457.2 mm rotor-tip span, octagonal hub, raised Ø160 mm GNSS radome" />
             <div class="gal-body">
               <h3 class="gal-title">Deployed Maritime ISR Configuration</h3>
               <p class="gal-cap">Six carbon-fiber arms on CNC 7075-T6 cam hinges, octagonal central hub, raised Ø160 mm GNSS radome, and wide carbon A-frame landing gear.</p>
@@ -872,7 +905,7 @@
           </article>
 
           <article class="gal-card">
-            <img src="/assets/wally1/wally1-folded.svg" alt="Wally-1 v4 folded transport envelope render" width="1280" height="720" loading="lazy" data-zoom-title="Wally-1 v4 Folded — 1,407.6 × 565.3 × 384.0 mm compact RHIB/deck envelope" />
+            <img src="/assets/portfolio/hexacopter-folded.svg" alt="Folded 6-arm maritime ISR airframe transport envelope render" width="1280" height="720" loading="lazy" data-zoom-title="6-Arm Maritime ISR Airframe, Folded — 1,407.6 × 565.3 × 384.0 mm compact RHIB/deck envelope" />
             <div class="gal-body">
               <h3 class="gal-title">Folded Transport Envelope (565.3 mm Width)</h3>
               <p class="gal-cap">Folds to 1,407.6 × 565.3 × 384.0 mm for single-operator stowage and rapid launch from a RHIB or steel deck.</p>
@@ -880,7 +913,7 @@
           </article>
 
           <article class="gal-card">
-            <img src="/assets/wally1/wally1-rear.svg" alt="Wally-1 v4 rear three-quarter view showing ventral bay and 4 horizontal drop pods" width="1280" height="720" loading="lazy" data-zoom-title="Wally-1 v4 Rear 3/4 — Rear marine bulkhead, underslung battery bay, and 4-station non-kinetic belly rack" />
+            <img src="/assets/portfolio/hexacopter-rear.svg" alt="Rear three-quarter view of the 6-arm maritime ISR airframe showing ventral bay and 4 horizontal drop pods" width="1280" height="720" loading="lazy" data-zoom-title="6-Arm Maritime ISR Airframe, Rear 3/4 — Rear marine bulkhead, underslung battery bay, and 4-station non-kinetic belly rack" />
             <div class="gal-body">
               <h3 class="gal-title">Rear 3/4 &amp; Modular Ventral Rail</h3>
               <p class="gal-cap">Tool-less ventral dovetail rail and Glenair 805 ZNU marine bulkhead swap between a comms relay pod, passive RF receiver, or the 4-station non-kinetic rack.</p>
@@ -888,7 +921,7 @@
           </article>
 
           <article class="gal-card">
-            <img src="/assets/wally1/drop-pod-belly.svg" alt="Wally-1 v4 belly close-up with Hadron 640R turret, battery cartridge, and 4 horizontal non-kinetic drop pods" width="1280" height="720" loading="lazy" data-zoom-title="Belly Loadout — 12S3P quick-swap battery cartridge, Hadron 640R turret, and 4 side-by-side non-kinetic drop pods" />
+            <img src="/assets/portfolio/payload-bay-belly.svg" alt="Belly close-up of the modular non-kinetic payload bay with Hadron 640R turret, battery cartridge, and 4 horizontal non-kinetic drop pods" width="1280" height="720" loading="lazy" data-zoom-title="Belly Loadout — 12S3P quick-swap battery cartridge, Hadron 640R turret, and 4 side-by-side non-kinetic drop pods" />
             <div class="gal-body">
               <h3 class="gal-title">Loaded 4-Station Non-Kinetic Belly Rack</h3>
               <p class="gal-cap">Four horizontal finned pods point nose-forward on a removable center-crossbar rack beneath the quick-swap 12S3P battery and EO/IR turret.</p>
@@ -896,7 +929,7 @@
           </article>
 
           <article class="gal-card">
-            <img src="/assets/wally1/drop-pod-hero.svg" alt="Exploded 4K render of non-kinetic horizontal drop pod with twist-lock bayonet nose and O-ring seal" width="1280" height="720" loading="lazy" data-zoom-title="Non-Kinetic Drop Pod Exploded — 180.0 mm × Ø46.0 mm body, 30° twist-lock bayonet nose, O-ring face seal" />
+            <img src="/assets/portfolio/payload-bay-hero.svg" alt="Exploded 4K render of non-kinetic horizontal drop pod with twist-lock bayonet nose and O-ring seal" width="1280" height="720" loading="lazy" data-zoom-title="Non-Kinetic Drop Pod Exploded — 180.0 mm × Ø46.0 mm body, 30° twist-lock bayonet nose, O-ring face seal" />
             <div class="gal-body">
               <h3 class="gal-title">Bayonet Nose &amp; O-Ring Seal (Exploded)</h3>
               <p class="gal-cap">180.0 mm length × Ø46.0 mm body with a push-and-twist 30° bayonet nose cone and O-ring face seal for splash-resistant maritime resupply.</p>
@@ -904,7 +937,7 @@
           </article>
 
           <article class="gal-card">
-            <img src="/assets/wally1/drop-pod-cutaway.svg" alt="Axial cutaway render of non-kinetic horizontal drop pod showing 175.9 mL internal payload volume" width="1280" height="720" loading="lazy" data-zoom-title="Non-Kinetic Drop Pod Cutaway — 175.9 mL internal volume for resupply canisters, unattended sensors, or maritime marker beacons" />
+            <img src="/assets/portfolio/payload-bay-cutaway.svg" alt="Axial cutaway render of non-kinetic horizontal drop pod showing 175.9 mL internal payload volume" width="1280" height="720" loading="lazy" data-zoom-title="Non-Kinetic Drop Pod Cutaway — 175.9 mL internal volume for resupply canisters, unattended sensors, or maritime marker beacons" />
             <div class="gal-body">
               <h3 class="gal-title">175.9 mL Non-Kinetic Payload Cutaway</h3>
               <p class="gal-cap">Internal chamber sized for resupply canisters, unattended sensors, and maritime marker beacons. Strictly non-kinetic — zero energetic or combat payloads.</p>
@@ -915,7 +948,7 @@
         <!-- Spec Table + 16-Week Roadmap -->
         <div class="two-col">
           <div class="panel">
-            <h3>Wally-1 v4 Baseline Architecture &amp; Modeled Performance</h3>
+            <h3>6-Arm Maritime ISR Airframe: Baseline Architecture &amp; Modeled Performance</h3>
             <table class="spec-tbl">
               <tbody>
                 <tr>
@@ -995,7 +1028,7 @@
               </div>
             </div>
             <div style="margin-top: 16px;">
-              <a class="btn btn-primary" style="width: 100%;" href="#inquiry" data-select-track="Wally-1 v4 Defense Prime Teaming & Government Inquiry">Request Wally-1 v4 Teaming Brief</a>
+              <a class="btn btn-primary" style="width: 100%;" href="#inquiry" data-select-track="Defense Prime Teaming & Government Inquiry">Request a Defense Teaming Brief</a>
             </div>
           </div>
         </div>
@@ -1007,8 +1040,8 @@
       <div class="wrap">
         <div class="sec-head">
           <div class="sec-kicker">Paid Engineering Services · One Parametric Source</div>
-          <h2>From Parametric CAD to 4K Renders &amp; Commercial PA6-CF Prototypes</h2>
-          <p class="sec-desc">Hardware teams lose time handing designs across separate CAD contractors, visualization studios, and print bureaus. Dark Sky Systems LLC runs all three steps from one parametric model — built on the exact workflow behind Wally-1 v4.</p>
+          <h2>From Parametric CAD to 4K Renders &amp; Rapid Hardware Prototyping</h2>
+          <p class="sec-desc">Hardware teams lose time handing designs across separate CAD contractors, visualization studios, and print bureaus. Dark Sky Systems LLC runs all three steps from one parametric model — built on the same workflow behind our in-house tactical UAS portfolio.</p>
         </div>
 
         <div class="compliance-note-bar">
@@ -1058,28 +1091,29 @@
           <!-- Service 3 -->
           <article class="svc-card">
             <div>
-              <div class="svc-tag">Pillar 03 · Commercial Prototyping</div>
-              <h3>Commercial PA6-CF &amp; TPU 95A Prototyping</h3>
-              <div class="svc-price">$130+ <span>minimum order</span></div>
+              <div class="svc-tag">Pillar 03 · Commercial · Non-C-UAS · Non-ITAR</div>
+              <h3>Rapid Hardware Prototyping &amp; Additive Manufacturing</h3>
+              <div class="svc-price">$130+ <span>commercial minimum</span></div>
               <ul class="svc-list">
-                <li>PA6-CF carbon-fiber nylon and TPU 95A slicing, printability audits, and prototype preparation on our Qidi Plus4 (305 × 305 × 280 mm, 0.4 mm hardened nozzle).</li>
+                <li>Custom enclosures, mounts, brackets, fixtures, and engineering-grade composite and polymer parts.</li>
+                <li>Material examples include carbon-fiber nylon (PA6-CF) and flexible polymers (TPU 95A), sliced and prepared on our Qidi Plus4 (305 × 305 × 280 mm, 0.4 mm hardened nozzle) with printability audits.</li>
                 <li>Watertight mesh verification, bed fit, support planning, and plate manifests with mass &amp; print-time estimates.</li>
                 <li>Typical commercial tiers: $130+ minimum · $175 medium (~200 g) · $425 large (~600 g).</li>
               </ul>
             </div>
             <div>
-              <p class="svc-footnote">Commercial non-C-UAS parts only. Digital print-ready packages ship immediately; physical Texas deliveries follow standard commercial tax compliance.</p>
-              <a class="btn btn-primary" style="width: 100%;" href="#inquiry" data-select-track="Commercial PA6-CF / TPU 95A Prototyping ($130+ min)">Request Prototyping Quote</a>
+              <p class="svc-footnote">Commercial / non-C-UAS / non-ITAR / non-Ch. 1702 scope only. Digital print-ready packages ship immediately; physical Texas deliveries follow standard commercial tax compliance.</p>
+              <a class="btn btn-primary" style="width: 100%;" href="#inquiry" data-select-track="Rapid Hardware Prototyping &amp; Additive Manufacturing ($130+ min)">Request Prototyping Quote</a>
             </div>
           </article>
         </div>
 
         <div class="bundle-bar">
           <div>
-            <h4>Combined CAD + Medium PA6-CF Prototype Bundle — $1,675</h4>
-            <p>One parametric CAD sprint ($1,500) paired with a commercial medium PA6-CF prototype run ($175) — zero handoff drift from model to functional part.</p>
+            <h4>Combined CAD + Rapid Hardware Prototyping Bundle — $1,675</h4>
+            <p>One parametric CAD sprint ($1,500) paired with a commercial medium additive-manufacturing prototype run ($175) — zero handoff drift from model to functional part.</p>
           </div>
-          <a class="btn btn-secondary" href="#inquiry" data-select-track="Combined CAD + PA6-CF Prototype Bundle ($1,675)">Request Combined Bundle</a>
+          <a class="btn btn-secondary" href="#inquiry" data-select-track="Combined CAD + Rapid Hardware Prototyping Bundle ($1,675)">Request Combined Bundle</a>
         </div>
       </div>
     </section>
@@ -1089,7 +1123,7 @@
       <div class="wrap">
         <div class="sec-head">
           <div class="sec-kicker">Direct Intake · Fast Scoping</div>
-          <h2>Request a Quote, SOW, or Wally-1 v4 Teaming Brief</h2>
+          <h2>Request a Quote, SOW, or Defense Teaming Brief</h2>
           <p class="sec-desc">Complete the intake below to generate a structured quote or teaming brief ready to send directly to Dark Sky Systems LLC. Commercial engineering jobs start upon signed SOW and 50% deposit.</p>
         </div>
 
@@ -1125,11 +1159,11 @@
             <div class="field">
               <label for="qTrack">Inquiry Track *</label>
               <select id="qTrack" name="track" required>
-                <option value="Wally-1 v4 Defense Prime Teaming & Government Inquiry">Wally-1 v4 Defense Prime Teaming &amp; Government Inquiry</option>
+                <option value="Defense Prime Teaming & Government Inquiry">Defense Prime Teaming &amp; Government Inquiry</option>
                 <option value="Custom Parametric CAD Sprint ($1,500)">Custom Parametric CAD Sprint ($1,500)</option>
                 <option value="4K Photorealistic Engineering Render Pack ($350–$600)">4K Photorealistic Engineering Render Pack ($350–$600)</option>
-                <option value="Commercial PA6-CF / TPU 95A Prototyping ($130+ min)">Commercial PA6-CF / TPU 95A Prototyping ($130+ min)</option>
-                <option value="Combined CAD + PA6-CF Prototype Bundle ($1,675)">Combined CAD + PA6-CF Prototype Bundle ($1,675)</option>
+                <option value="Rapid Hardware Prototyping &amp; Additive Manufacturing ($130+ min)">Rapid Hardware Prototyping &amp; Additive Manufacturing ($130+ min)</option>
+                <option value="Combined CAD + Rapid Hardware Prototyping Bundle ($1,675)">Combined CAD + Rapid Hardware Prototyping Bundle ($1,675)</option>
               </select>
             </div>
 
@@ -1168,17 +1202,17 @@
               </li>
               <li>
                 <strong>Clear Commercial Scope</strong>
-                Custom CAD, 4K Cycles rendering, and commercial PA6-CF/TPU prototyping cover commercial and civil non-C-UAS hardware only — zero ITAR/EAR-controlled technical data and zero Texas Ch. 1702 security services.
+                Custom CAD, 4K Cycles rendering, and rapid hardware prototyping &amp; additive manufacturing cover commercial and civil non-C-UAS hardware only — zero ITAR/EAR-controlled technical data and zero Texas Ch. 1702 security services.
               </li>
               <li>
-                <strong>Wally-1 v4 Defense Prime Teaming</strong>
-                Teaming inquiries are handled directly by Dark Sky Systems LLC leadership (SAM.gov Active · UEI WG1JEKC2B5B6 · CAGE 251P3). No prior NSWC or USSOCOM awards are claimed.
+                <strong>Defense Prime Teaming</strong>
+                Teaming inquiries are handled directly by Dark Sky Systems LLC leadership (SAM.gov Active · UEI WG1JEKC2B5B6 · CAGE 251P3). No prior government program awards are claimed.
               </li>
             </ul>
             <div style="font-size: 12.8px; color: var(--text-dim); line-height: 1.5;">
               Direct contacts:<br />
               Services &amp; Quotes: <a href="mailto:sales@darksky.systems">sales@darksky.systems</a><br />
-              Wally-1 v4 Teaming &amp; Gov: <a href="mailto:tim@darksky.systems">tim@darksky.systems</a>
+              Defense Teaming &amp; Gov: <a href="mailto:tim@darksky.systems">tim@darksky.systems</a>
             </div>
           </aside>
         </div>
@@ -1202,8 +1236,8 @@
         <div>
           <h4>Primary Tracks</h4>
           <ul class="footer-links">
-            <li><a href="#wally1">Wally-1 v4 Maritime ISR Hexacopter</a></li>
-            <li><a href="#renders">Verified 4K CAD Renders</a></li>
+            <li><a href="#teaming">Defense Prime Teaming</a></li>
+            <li><a href="#renders">Tactical UAS Engineering Portfolio</a></li>
             <li><a href="#services">Parametric CAD &amp; Render Services</a></li>
             <li><a href="#inquiry">Quote &amp; 50%-Deposit Intake</a></li>
           </ul>
@@ -1220,7 +1254,7 @@
       </div>
       <div class="footer-bottom">
         <span>© 2026 Dark Sky Systems LLC (trade name Dark Sky). All rights reserved.</span>
-        <span>Wally-1 v4 is strictly non-kinetic (TRL 3 pre-test analytical). All hardware receivers in /shop/ are receive-only.</span>
+        <span>Our tactical UAS portfolio is strictly non-kinetic (TRL 3 pre-test analytical). All hardware receivers in /shop/ are receive-only.</span>
       </div>
     </div>
   </footer>
@@ -1284,7 +1318,7 @@
         var track = trackSelect.value;
         var scope = document.getElementById("qScope").value.trim();
 
-        var isTeaming = track.indexOf("Wally-1") !== -1;
+        var isTeaming = track.indexOf("Defense Prime Teaming") !== -1;
         var toEmail = isTeaming ? "tim@darksky.systems" : "sales@darksky.systems";
         var subject = "[Dark Sky Systems LLC] " + track + " — " + org;
 
@@ -1302,7 +1336,7 @@
           "",
           "Terms Acknowledged:",
           isTeaming
-            ? "- Wally-1 v4 defense prime teaming / government inquiry (SAM.gov Active, UEI WG1JEKC2B5B6, CAGE 251P3)."
+            ? "- Defense prime teaming / government inquiry (SAM.gov Active, UEI WG1JEKC2B5B6, CAGE 251P3)."
             : "- Commercial / civil non-C-UAS, non-ITAR scope. 50% deposit due on SOW execution, 50% balance on delivery via ACH, wire, or check payable to Dark Sky Systems LLC."
         ];
         var body = lines.join("\n");
