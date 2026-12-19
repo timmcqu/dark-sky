@@ -3,1219 +3,474 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Dark Sky Systems LLC — Defense Prime Teaming &amp; Rapid Hardware Engineering</title>
-  <meta name="description" content="Dark Sky Systems LLC (trade name Dark Sky): defense prime teaming and rapid hardware engineering — parametric CAD sprints ($1,500), 4K engineering renders ($350 / $600), and rapid hardware prototyping &amp; additive manufacturing ($130+). SAM.gov Active (UEI WG1JEKC2B5B6, CAGE 251P3)." />
+  <title>Dark Sky Systems LLC — Defense Technology &amp; Tactical Systems Engineering</title>
+  <meta name="description" content="Dark Sky Systems LLC (trade name Dark Sky): tactical unmanned systems, passive receive-only RF and dismounted airspace awareness, and rapid hardware engineering for U.S. defense primes, integrators, and government programs. SAM.gov Active, UEI WG1JEKC2B5B6, CAGE 251P3." />
   <link rel="canonical" href="https://darksky.systems/" />
   <link rel="icon" href="/favicon.ico" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://darksky.systems/" />
   <meta property="og:site_name" content="Dark Sky Systems LLC" />
-  <meta property="og:title" content="Dark Sky Systems LLC — Defense Prime Teaming &amp; Rapid Hardware Engineering" />
-  <meta property="og:description" content="Parametric CAD sprints ($1,500), 4K engineering renders ($350 / $600), and rapid hardware prototyping &amp; additive manufacturing ($130+), plus defense prime teaming. SAM.gov Active (UEI WG1JEKC2B5B6, CAGE 251P3)." />
+  <meta property="og:title" content="Dark Sky Systems LLC — Defense Technology &amp; Tactical Systems Engineering" />
+  <meta property="og:description" content="Tactical unmanned systems, passive RF and dismounted airspace awareness, and rapid hardware engineering. SAM.gov Active small business. Program, teaming, and RFQ inquiries welcome." />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Dark Sky Systems LLC — Defense Prime Teaming &amp; Rapid Hardware Engineering" />
-  <meta name="twitter:description" content="Defense prime teaming and rapid hardware engineering: parametric CAD, 4K Cycles renders, and rapid hardware prototyping and additive manufacturing." />
+  <meta name="twitter:title" content="Dark Sky Systems LLC — Defense Technology &amp; Tactical Systems Engineering" />
+  <meta name="twitter:description" content="Tactical unmanned systems, passive RF and dismounted airspace awareness, and rapid hardware engineering for U.S. defense primes and government programs." />
   <style>
     :root {
-      --bg: #070a0f;
-      --bg-elev: #0d131d;
-      --bg-card: #111826;
-      --bg-card-hover: #162033;
-      --border: #1e2a3d;
-      --border-strong: #2d3e58;
-      --text: #eef3fa;
-      --text-muted: #9aa9be;
-      --text-dim: #6f8098;
-      --accent: #38bdf8;
-      --accent-strong: #0ea5e9;
-      --accent-glow: rgba(56, 189, 248, 0.16);
-      --amber: #f59e0b;
-      --amber-bg: rgba(245, 158, 11, 0.12);
-      --green: #34d399;
-      --green-bg: rgba(52, 211, 153, 0.12);
-      --radius: 14px;
-      --radius-sm: 10px;
-      --maxw: 1200px;
-      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+      --bg: #06080b;
+      --panel: #0b0f14;
+      --panel-2: #0e131a;
+      --line: #1b232d;
+      --line-strong: #2a3542;
+      --text: #e8edf2;
+      --muted: #93a0ad;
+      --dim: #64717e;
+      --accent: #7dd3c0;
+      --accent-2: #d8e2ea;
+      --maxw: 1240px;
+      --font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
     }
-
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; background: var(--bg); color: var(--text); font-family: var(--font); -webkit-font-smoothing: antialiased; }
-    body { margin: 0; line-height: 1.6; background: radial-gradient(1200px 600px at 80% -10%, rgba(14, 165, 233, 0.14), transparent 60%), var(--bg); }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    img { max-width: 100%; display: block; }
+    body { margin: 0; line-height: 1.55; background: var(--bg); }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
+    .mono { font-family: var(--mono); }
 
-    .wrap { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 20px; }
+    /* Credential bar */
+    .cred-bar { border-bottom: 1px solid var(--line); background: #080b0f; }
+    .cred-bar .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 20px; padding-top: 8px; padding-bottom: 8px; }
+    .cred-items { display: flex; flex-wrap: wrap; gap: 4px 0; font-family: var(--mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+    .cred-items span { padding: 0 12px; border-left: 1px solid var(--line-strong); }
+    .cred-items span:first-child { padding-left: 0; border-left: none; }
+    .cred-items strong { color: var(--text); font-weight: 600; }
+    .status { display: inline-flex; align-items: center; gap: 7px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+    .status::before { content: ""; width: 6px; height: 6px; background: var(--accent); border-radius: 50%; box-shadow: 0 0 0 3px rgba(125, 211, 192, 0.15); }
 
-    /* Compliance top bar */
-    .compliance-strip {
-      background: #0a0f18;
-      border-bottom: 1px solid var(--border);
-      font-size: 12px;
-      color: var(--text-muted);
-      padding: 8px 0;
-    }
-    .compliance-strip .wrap {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px 18px;
-    }
-    .compliance-items {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 6px 14px;
-      font-family: var(--mono);
-      font-size: 11.5px;
-    }
-    .compliance-items strong { color: var(--text); font-weight: 600; }
-    .dot { color: var(--border-strong); }
-    .sam-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--green-bg);
-      color: var(--green);
-      border: 1px solid rgba(52, 211, 153, 0.3);
-      padding: 2px 9px;
-      border-radius: 999px;
-      font-family: var(--mono);
-      font-size: 11px;
-      font-weight: 600;
-    }
-    .sam-pill::before {
-      content: "";
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--green);
-    }
-
-    /* Sticky Nav */
-    header.nav {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(7, 10, 15, 0.88);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      min-height: 64px;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      color: var(--text);
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      font-size: 15px;
-      text-transform: uppercase;
-    }
-    .brand:hover { text-decoration: none; }
-    .brand-mark {
-      width: 28px;
-      height: 28px;
-      border-radius: 7px;
-      background: linear-gradient(135deg, #0ea5e9, #1d4ed8);
-      display: grid;
-      place-items: center;
-      font-family: var(--mono);
-      font-size: 13px;
-      font-weight: 800;
-      color: #fff;
-      box-shadow: 0 0 18px rgba(14, 165, 233, 0.35);
-    }
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 22px;
-      font-size: 14px;
-      font-weight: 500;
-    }
-    .nav-links a { color: var(--text-muted); }
-    .nav-links a:hover { color: var(--text); text-decoration: none; }
-    .nav-cta {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--accent-strong);
-      color: #03111c !important;
-      font-weight: 700;
-      font-size: 13.5px;
-      padding: 9px 15px;
-      border-radius: 9px;
-      transition: background 0.15s ease, transform 0.15s ease;
-    }
-    .nav-cta:hover { background: var(--accent); text-decoration: none; transform: translateY(-1px); }
+    /* Nav */
+    header.nav { position: sticky; top: 0; z-index: 40; background: rgba(6, 8, 11, 0.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 64px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; font-size: 14px; }
+    .brand svg { width: 26px; height: 26px; }
+    .nav-links { display: flex; align-items: center; gap: 28px; font-family: var(--mono); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+    .nav-links a:hover { color: var(--text); }
+    .nav-links .secondary { color: var(--dim); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 13px 20px; font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; border: 1px solid transparent; cursor: pointer; transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease; }
+    .btn-primary { background: var(--accent-2); color: #06080b; border-color: var(--accent-2); }
+    .btn-primary:hover { background: #ffffff; border-color: #ffffff; }
+    .btn-ghost { background: transparent; color: var(--text); border-color: var(--line-strong); }
+    .btn-ghost:hover { border-color: var(--muted); }
+    .nav-cta { padding: 10px 16px; }
 
     /* Hero */
-    .hero {
-      padding: 56px 0 44px;
-      border-bottom: 1px solid var(--border);
-    }
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.05fr 1.15fr;
-      gap: 36px;
-      align-items: center;
-    }
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-family: var(--mono);
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--accent);
-      background: var(--accent-glow);
-      border: 1px solid rgba(56, 189, 248, 0.28);
-      padding: 5px 12px;
-      border-radius: 999px;
-      margin-bottom: 16px;
-    }
-    h1 {
-      margin: 0 0 14px;
-      font-size: clamp(30px, 4.2vw, 48px);
-      line-height: 1.12;
-      letter-spacing: -0.02em;
-      color: #f8fbff;
-    }
-    .hero-sub {
-      margin: 0 0 24px;
-      font-size: 16.5px;
-      color: var(--text-muted);
-      max-width: 58ch;
-    }
-    .cta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 26px;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 13px 20px;
-      border-radius: 10px;
-      font-size: 14.5px;
-      font-weight: 700;
-      border: 1px solid transparent;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-    .btn-primary {
-      background: var(--accent-strong);
-      color: #03111c;
-      box-shadow: 0 8px 24px rgba(14, 165, 233, 0.28);
-    }
-    .btn-primary:hover { background: var(--accent); text-decoration: none; transform: translateY(-1px); }
-    .btn-secondary {
-      background: var(--bg-card);
-      color: var(--text);
-      border-color: var(--border-strong);
-    }
-    .btn-secondary:hover { background: var(--bg-card-hover); border-color: var(--accent); text-decoration: none; }
+    .hero { position: relative; border-bottom: 1px solid var(--line); overflow: hidden; }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; min-height: 640px; }
+    .hero-copy { padding: 84px 48px 72px 0; border-right: 1px solid var(--line); display: flex; flex-direction: column; justify-content: center; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 12px; font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin-bottom: 22px; }
+    .eyebrow::before { content: ""; width: 28px; height: 1px; background: var(--accent); }
+    h1 { margin: 0 0 22px; font-size: clamp(34px, 4.6vw, 60px); line-height: 1.02; letter-spacing: -0.025em; font-weight: 700; color: #f4f7fa; }
+    h1 span { display: block; color: var(--muted); font-weight: 500; }
+    .hero-sub { margin: 0 0 34px; max-width: 56ch; font-size: 17px; color: var(--muted); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
 
-    .hero-media {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      overflow: hidden;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
-    }
-    .hero-media img {
-      width: 100%;
-      height: auto;
-      aspect-ratio: 16 / 10;
-      object-fit: contain;
-      object-position: center;
-      background: #c0c1c3;
-      cursor: zoom-in;
-    }
-    .hero-media-cap {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      padding: 11px 16px;
-      font-size: 12.5px;
-      color: var(--text-muted);
-      border-top: 1px solid var(--border);
-      background: #0b1019;
-    }
-    .hero-media-cap code {
-      font-family: var(--mono);
-      font-size: 11.5px;
-      color: var(--accent);
-    }
-
-    /* Hero service chips */
-    .hero-offers {
-      list-style: none;
-      margin: 0 0 22px;
-      padding: 0;
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 8px;
-    }
-    .hero-offers li {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 9px 12px;
-      font-size: 13px;
-      color: var(--text-muted);
-      line-height: 1.35;
-    }
-    .hero-offers strong { display: block; color: #f8fbff; font-family: var(--mono); font-size: 16px; }
-    .hero-offers a { color: inherit; }
-    .hero-offers a:hover { text-decoration: none; }
-    @media (max-width: 420px) { .hero-offers { grid-template-columns: 1fr; } }
-
-    /* KPI Strip */
-    .kpi-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 14px;
-      margin-top: 34px;
-    }
-    .kpi {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 16px 18px;
-    }
-    .kpi-val {
-      font-size: 24px;
-      font-weight: 800;
-      color: #f8fbff;
-      letter-spacing: -0.02em;
-      font-family: var(--mono);
-    }
-    .kpi-lbl {
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--accent);
-      margin-top: 2px;
-    }
-    .kpi-note {
-      font-size: 12px;
-      color: var(--text-dim);
-      margin-top: 4px;
-      line-height: 1.4;
-    }
-
-    /* Honest Maturity Banner */
-    .honesty-banner {
-      margin-top: 20px;
-      background: var(--amber-bg);
-      border: 1px solid rgba(245, 158, 11, 0.32);
-      border-radius: var(--radius-sm);
-      padding: 14px 18px;
-      font-size: 13.5px;
-      color: #fde68a;
-      display: flex;
-      gap: 12px;
-      align-items: flex-start;
-    }
-    .honesty-banner strong { color: #fef3c7; }
+    .hero-visual { position: relative; display: grid; place-items: center; padding: 40px 0 40px 40px; background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 48px 48px; background-position: -1px -1px; }
+    .hero-visual svg.motif { width: min(100%, 460px); height: auto; }
+    .telemetry { position: absolute; left: 40px; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); background: rgba(6, 8, 11, 0.85); }
+    .telemetry div { padding: 12px 16px; border-left: 1px solid var(--line); font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--dim); }
+    .telemetry div:first-child { border-left: none; }
+    .telemetry strong { display: block; color: var(--text); font-size: 12px; letter-spacing: 0.08em; margin-top: 2px; }
 
     /* Sections */
-    section.block {
-      padding: 64px 0;
-      border-bottom: 1px solid var(--border);
-    }
-    .sec-head {
-      margin-bottom: 30px;
-      max-width: 760px;
-    }
-    .sec-kicker {
-      font-family: var(--mono);
-      font-size: 12px;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--accent);
-      margin-bottom: 8px;
-      font-weight: 700;
-    }
-    h2 {
-      margin: 0 0 10px;
-      font-size: clamp(24px, 3vw, 34px);
-      line-height: 1.18;
-      letter-spacing: -0.015em;
-      color: #f8fbff;
-    }
-    .sec-desc {
-      margin: 0;
-      color: var(--text-muted);
-      font-size: 15.5px;
-    }
+    section.block { border-bottom: 1px solid var(--line); }
+    .sec-head { display: grid; grid-template-columns: 220px 1fr; gap: 24px; padding: 56px 0 36px; border-bottom: 1px solid var(--line); }
+    .sec-index { font-family: var(--mono); font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); padding-top: 8px; }
+    h2 { margin: 0 0 10px; font-size: clamp(26px, 3vw, 38px); line-height: 1.08; letter-spacing: -0.02em; color: #f4f7fa; }
+    .sec-desc { margin: 0; max-width: 70ch; color: var(--muted); font-size: 16px; }
 
-    /* Gallery */
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
-    .gal-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      transition: border-color 0.15s ease, transform 0.15s ease;
-    }
-    .gal-card:hover { border-color: var(--accent); transform: translateY(-2px); }
-    .gal-card img {
-      width: 100%;
-      height: auto;
-      aspect-ratio: 16 / 9;
-      object-fit: contain;
-      cursor: zoom-in;
-      background: #0b0f17;
-    }
-    .gal-body { padding: 14px 16px; }
-    .gal-title {
-      font-size: 14.5px;
-      font-weight: 700;
-      color: var(--text);
-      margin: 0 0 5px;
-    }
-    .gal-cap {
-      font-size: 12.8px;
-      color: var(--text-muted);
-      margin: 0;
-      line-height: 1.48;
-    }
+    .pillars { display: grid; grid-template-columns: repeat(3, 1fr); }
+    .pillar { padding: 36px 32px 40px; border-left: 1px solid var(--line); display: flex; flex-direction: column; gap: 14px; }
+    .pillar:first-child { border-left: none; padding-left: 0; }
+    .pillar-num { font-family: var(--mono); font-size: 12px; letter-spacing: 0.16em; color: var(--dim); }
+    .pillar h3 { margin: 0; font-size: 21px; line-height: 1.2; letter-spacing: -0.01em; color: #f4f7fa; }
+    .pillar p { margin: 0; color: var(--muted); font-size: 15px; }
+    .pillar ul { margin: 4px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+    .pillar li { padding: 9px 0; border-bottom: 1px solid var(--line); font-family: var(--mono); font-size: 12px; letter-spacing: 0.04em; color: var(--muted); display: flex; gap: 10px; }
+    .pillar li::before { content: "+"; color: var(--accent); }
+    .pillar .pillar-link { margin-top: auto; padding-top: 10px; font-family: var(--mono); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent-2); }
+    .pillar .pillar-link:hover { color: var(--accent); }
 
-    /* Specs + 16-week path */
-    .two-col {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 28px;
-      align-items: start;
-      margin-top: 34px;
-    }
-    .panel {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 22px;
-    }
-    .panel h3 {
-      margin: 0 0 14px;
-      font-size: 18px;
-      color: #f8fbff;
-    }
-    table.spec-tbl {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 13.5px;
-    }
-    table.spec-tbl tr { border-bottom: 1px solid var(--border); }
-    table.spec-tbl tr:last-child { border-bottom: none; }
-    table.spec-tbl th {
-      text-align: left;
-      padding: 9px 10px 9px 0;
-      color: var(--text-muted);
-      font-weight: 600;
-      width: 36%;
-      vertical-align: top;
-    }
-    table.spec-tbl td {
-      padding: 9px 0;
-      color: var(--text);
-      vertical-align: top;
-    }
-    .basis-tag {
-      display: inline-block;
-      font-family: var(--mono);
-      font-size: 10.5px;
-      color: var(--text-dim);
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      padding: 1px 6px;
-      margin-left: 6px;
-      vertical-align: middle;
-    }
+    /* Approach */
+    .approach { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .step { padding: 30px 26px 36px; border-left: 1px solid var(--line); }
+    .step:first-child { border-left: none; padding-left: 0; }
+    .step .n { font-family: var(--mono); font-size: 11px; letter-spacing: 0.16em; color: var(--accent); }
+    .step h3 { margin: 10px 0 6px; font-size: 16px; color: #f4f7fa; }
+    .step p { margin: 0; font-size: 14px; color: var(--muted); }
 
-    .roadmap {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-    .phase {
-      background: #0b1019;
-      border: 1px solid var(--border);
-      border-left: 3px solid var(--accent-strong);
-      border-radius: 10px;
-      padding: 13px 15px;
-    }
-    .phase-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 5px;
-    }
-    .phase-wk {
-      font-family: var(--mono);
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--accent);
-    }
-    .phase-exit {
-      font-size: 11.5px;
-      color: var(--green);
-      font-family: var(--mono);
-    }
-    .phase p {
-      margin: 0;
-      font-size: 13px;
-      color: var(--text-muted);
-      line-height: 1.5;
-    }
+    /* Credentials grid */
+    .cred-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-bottom: 1px solid var(--line); }
+    .cred-cell { padding: 28px 26px; border-left: 1px solid var(--line); }
+    .cred-cell:first-child { border-left: none; padding-left: 0; }
+    .cred-cell .k { font-family: var(--mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--dim); }
+    .cred-cell .v { margin-top: 8px; font-size: 18px; font-weight: 600; color: #f4f7fa; font-family: var(--mono); letter-spacing: 0.02em; }
+    .cred-cell .s { margin-top: 4px; font-size: 13px; color: var(--muted); }
 
-    /* Services */
-    .compliance-note-bar {
-      display: inline-flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      background: rgba(56, 189, 248, 0.08);
-      border: 1px solid rgba(56, 189, 248, 0.25);
-      border-radius: 10px;
-      padding: 10px 14px;
-      font-size: 13px;
-      color: #bae6fd;
-      margin-bottom: 26px;
-    }
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-    .svc-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: border-color 0.15s ease;
-    }
-    .svc-card:hover { border-color: var(--accent); }
-    .svc-tag {
-      font-family: var(--mono);
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--accent);
-      margin-bottom: 8px;
-    }
-    .svc-card h3 {
-      margin: 0 0 8px;
-      font-size: 20px;
-      color: #f8fbff;
-    }
-    .svc-price {
-      font-family: var(--mono);
-      font-size: 26px;
-      font-weight: 800;
-      color: #f8fbff;
-      margin: 8px 0 4px;
-    }
-    .svc-price span {
-      font-size: 13px;
-      font-weight: 500;
-      color: var(--text-muted);
-    }
-    .svc-list {
-      margin: 14px 0 20px;
-      padding: 0 0 0 18px;
-      color: var(--text-muted);
-      font-size: 13.8px;
-    }
-    .svc-list li { margin-bottom: 8px; }
-    .svc-footnote {
-      font-size: 12px;
-      color: var(--text-dim);
-      margin: 0 0 16px;
-      line-height: 1.45;
-      border-top: 1px solid var(--border);
-      padding-top: 12px;
-    }
-    .bundle-bar {
-      margin-top: 20px;
-      background: linear-gradient(90deg, rgba(14, 165, 233, 0.12), rgba(17, 24, 38, 0.95));
-      border: 1px solid rgba(56, 189, 248, 0.32);
-      border-radius: var(--radius);
-      padding: 18px 22px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-    }
-    .bundle-bar h4 { margin: 0 0 4px; font-size: 16.5px; color: #f8fbff; }
-    .bundle-bar p { margin: 0; font-size: 13.5px; color: var(--text-muted); }
+    /* Inquiry */
+    .inquiry-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; border-top: 1px solid var(--line); }
+    form.intake { padding: 40px 40px 48px 0; border-right: 1px solid var(--line); }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .field { margin-bottom: 18px; }
+    .field label { display: block; font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 7px; }
+    .field input, .field select, .field textarea { width: 100%; background: var(--panel); border: 1px solid var(--line-strong); border-radius: 0; padding: 12px 13px; color: var(--text); font-family: var(--font); font-size: 14.5px; outline: none; }
+    .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--accent); }
+    .field textarea { min-height: 130px; resize: vertical; }
+    .aside { padding: 40px 0 48px 40px; }
+    .aside h3 { margin: 0 0 14px; font-size: 16px; letter-spacing: 0.02em; color: #f4f7fa; }
+    .aside dl { margin: 0 0 26px; }
+    .aside dt { font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--dim); margin-top: 14px; }
+    .aside dd { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .aside a { color: var(--accent-2); border-bottom: 1px solid var(--line-strong); }
+    .brief { display: none; margin-top: 22px; border: 1px solid var(--accent); background: var(--panel); padding: 18px; }
+    .brief.visible { display: block; }
+    .brief h4 { margin: 0 0 10px; font-family: var(--mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+    .brief pre { margin: 0 0 14px; white-space: pre-wrap; word-break: break-word; font-family: var(--mono); font-size: 12.5px; color: var(--text); background: #070a0e; border: 1px solid var(--line); padding: 12px; max-height: 300px; overflow: auto; }
+    .brief-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 
-    /* Quote & Deposit Intake */
-    .intake-grid {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 28px;
-      align-items: start;
-    }
-    form.intake-form {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 26px;
-    }
-    .form-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-    }
-    .field { margin-bottom: 16px; }
-    .field label {
-      display: block;
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--text);
-      margin-bottom: 6px;
-    }
-    .field input, .field select, .field textarea {
-      width: 100%;
-      background: #080c13;
-      border: 1px solid var(--border-strong);
-      border-radius: 9px;
-      padding: 11px 13px;
-      color: var(--text);
-      font-family: var(--font);
-      font-size: 14px;
-      outline: none;
-      transition: border-color 0.15s ease;
-    }
-    .field input:focus, .field select:focus, .field textarea:focus {
-      border-color: var(--accent);
-    }
-    .field textarea { min-height: 115px; resize: vertical; }
-    .check-row {
-      display: flex;
-      gap: 10px;
-      align-items: flex-start;
-      font-size: 12.8px;
-      color: var(--text-muted);
-      margin-bottom: 18px;
-    }
-    .check-row input { width: auto; margin-top: 3px; accent-color: var(--accent-strong); }
-
-    .terms-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 24px;
-    }
-    .terms-card h3 { margin: 0 0 12px; font-size: 18px; color: #f8fbff; }
-    .terms-list {
-      list-style: none;
-      padding: 0;
-      margin: 0 0 18px;
-    }
-    .terms-list li {
-      padding: 10px 0;
-      border-bottom: 1px solid var(--border);
-      font-size: 13.5px;
-      color: var(--text-muted);
-    }
-    .terms-list li:last-child { border-bottom: none; }
-    .terms-list strong { color: var(--text); display: block; margin-bottom: 2px; }
-
-    .brief-output {
-      display: none;
-      margin-top: 20px;
-      background: #080c13;
-      border: 1px solid var(--green);
-      border-radius: var(--radius-sm);
-      padding: 18px;
-    }
-    .brief-output.visible { display: block; }
-    .brief-output h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--green); }
-    .brief-output pre {
-      margin: 0 0 14px;
-      white-space: pre-wrap;
-      word-break: break-word;
-      font-family: var(--mono);
-      font-size: 12.2px;
-      color: var(--text);
-      background: #0d131d;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 12px;
-      max-height: 280px;
-      overflow: auto;
-    }
-    .brief-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    /* Footer & Compliance Bar */
-    footer.site-footer {
-      padding: 44px 0 56px;
-      background: #05070b;
-      font-size: 13.5px;
-      color: var(--text-muted);
-    }
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr 1fr;
-      gap: 28px;
-      padding-bottom: 28px;
-      border-bottom: 1px solid var(--border);
-    }
-    .footer-grid h4 {
-      margin: 0 0 10px;
-      font-size: 13px;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--text);
-    }
-    .footer-links {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-    }
-    .footer-links a { color: var(--text-muted); }
-    .footer-links a:hover { color: var(--accent); }
-    .footer-bottom {
-      padding-top: 20px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 12px;
-      font-size: 12.2px;
-      color: var(--text-dim);
-    }
-
-    /* Lightbox */
-    .lightbox {
-      position: fixed;
-      inset: 0;
-      z-index: 100;
-      background: rgba(3, 6, 11, 0.92);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-    }
-    .lightbox.open { display: flex; }
-    .lightbox-inner {
-      max-width: 1120px;
-      width: 100%;
-      background: var(--bg-card);
-      border: 1px solid var(--border-strong);
-      border-radius: 14px;
-      overflow: hidden;
-    }
-    .lightbox-inner img { width: 100%; height: auto; max-height: 78vh; object-fit: contain; background: #070a0f; }
-    .lightbox-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 16px;
-      padding: 12px 18px;
-      border-top: 1px solid var(--border);
-      font-size: 13.5px;
-      color: var(--text-muted);
-    }
-    .lightbox-close {
-      background: var(--bg-elev);
-      color: var(--text);
-      border: 1px solid var(--border-strong);
-      border-radius: 8px;
-      padding: 6px 14px;
-      cursor: pointer;
-      font-weight: 600;
-    }
+    /* Footer */
+    footer { background: #05070a; }
+    .foot-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 32px; padding: 48px 0 32px; border-bottom: 1px solid var(--line); }
+    footer h4 { margin: 0 0 12px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+    footer p { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.7; }
+    footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: var(--muted); }
+    footer ul a:hover { color: var(--text); }
+    .foot-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding: 20px 0 36px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.06em; color: var(--dim); }
 
     @media (max-width: 980px) {
-      .hero-grid, .two-col, .intake-grid, .footer-grid { grid-template-columns: 1fr; }
-      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
-      .gallery-grid, .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero-copy { padding: 56px 0 40px; border-right: none; border-bottom: 1px solid var(--line); }
+      .hero-visual { padding: 32px 0 72px; min-height: 420px; }
+      .telemetry { left: 0; }
+      .pillars, .approach, .cred-grid, .inquiry-grid, .foot-grid, .sec-head { grid-template-columns: 1fr; }
+      .pillar, .step, .cred-cell { border-left: none; border-top: 1px solid var(--line); padding-left: 0; }
+      .pillar:first-child, .step:first-child, .cred-cell:first-child { border-top: none; }
+      form.intake { padding: 32px 0; border-right: none; border-bottom: 1px solid var(--line); }
+      .aside { padding: 32px 0; }
     }
-    @media (max-width: 640px) {
+    @media (max-width: 720px) {
       .nav-links { display: none; }
-      .kpi-grid, .gallery-grid, .services-grid, .form-row { grid-template-columns: 1fr; }
-      .hero { padding: 36px 0 32px; }
-      section.block { padding: 44px 0; }
+      .form-row { grid-template-columns: 1fr; }
+      .wrap { padding: 0 18px; }
     }
-    /* Capability card (hero right) */
-    .cap-card {
-      background: linear-gradient(160deg, #111a2a 0%, #0b111b 100%);
-      border: 1px solid var(--border-strong);
-      border-radius: 16px;
-      overflow: hidden;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
-    }
-    .cap-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      padding: 16px 20px;
-      border-bottom: 1px solid var(--border);
-      background: rgba(56, 189, 248, 0.06);
-    }
-    .cap-head h2 {
-      margin: 0;
-      font-size: 15px;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      font-family: var(--mono);
-      color: var(--accent);
-    }
-    .cap-body { padding: 6px 20px 4px; }
-    .cap-row {
-      display: grid;
-      grid-template-columns: 150px 1fr;
-      gap: 12px;
-      padding: 11px 0;
-      border-bottom: 1px solid var(--border);
-      font-size: 14px;
-    }
-    .cap-row:last-child { border-bottom: none; }
-    .cap-k { color: var(--text-muted); font-weight: 600; }
-    .cap-v { color: var(--text); }
-    .cap-v strong { color: #f8fbff; font-family: var(--mono); }
-    .cap-foot { padding: 16px 20px 20px; border-top: 1px solid var(--border); }
-    .cap-foot .btn { width: 100%; }
-    .cap-note { margin: 10px 0 0; font-size: 12.5px; color: var(--text-dim); text-align: center; }
-    @media (max-width: 480px) { .cap-row { grid-template-columns: 1fr; gap: 2px; } }
-
-    /* Deliverables & process */
-    .proc-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-    }
-    .proc {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 20px;
-    }
-    .proc-num {
-      font-family: var(--mono);
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--accent);
-      letter-spacing: 0.08em;
-    }
-    .proc h3 { margin: 8px 0 6px; font-size: 17px; color: #f8fbff; }
-    .proc p { margin: 0; font-size: 13.5px; color: var(--text-muted); line-height: 1.5; }
-    .teaming-band {
-      margin-top: 22px;
-      display: grid;
-      grid-template-columns: 1.4fr 0.6fr;
-      gap: 20px;
-      align-items: center;
-      background: var(--bg-card);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius);
-      padding: 22px 24px;
-    }
-    .teaming-band h3 { margin: 0 0 6px; font-size: 18px; color: #f8fbff; }
-    .teaming-band p { margin: 0; font-size: 14px; color: var(--text-muted); }
-    @media (max-width: 980px) { .proc-grid { grid-template-columns: repeat(2, 1fr); } .teaming-band { grid-template-columns: 1fr; } }
-    @media (max-width: 640px) { .proc-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
 
-  <!-- Top Company & Compliance Bar -->
-  <div class="compliance-strip" role="region" aria-label="Company and Federal Registration">
+  <div class="cred-bar" role="region" aria-label="Company credentials">
     <div class="wrap">
-      <div class="compliance-items">
-        <strong>Dark Sky Systems LLC</strong>
-        <span class="dot">·</span>
-        <span>Trade Name: <strong>Dark Sky</strong></span>
-        <span class="dot">·</span>
-        <span>Texas LLC SOS <strong>806750312</strong></span>
-        <span class="dot">·</span>
+      <div class="cred-items">
+        <span><strong>Dark Sky Systems LLC</strong></span>
+        <span>Trade name <strong>Dark Sky</strong></span>
+        <span>Texas LLC · SOS <strong>806750312</strong></span>
         <span>UEI <strong>WG1JEKC2B5B6</strong></span>
-        <span class="dot">·</span>
         <span>CAGE <strong>251P3</strong></span>
+        <span>U.S.-owned, non-FCOC</span>
       </div>
-      <span class="sam-pill">SAM.gov Active</span>
+      <span class="status">SAM.gov Active</span>
     </div>
   </div>
 
-  <!-- Navigation -->
   <header class="nav">
     <div class="wrap nav-inner">
-      <a class="brand" href="#top">
-        <span class="brand-mark">DS</span>
-        <span>Dark Sky Systems LLC</span>
+      <a class="brand" href="#top" aria-label="Dark Sky Systems LLC home">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#7dd3c0" stroke-width="1.2"/><circle cx="16" cy="16" r="8" fill="none" stroke="#2a3542" stroke-width="1"/><path d="M16 1v30M1 16h30" stroke="#2a3542" stroke-width="1"/><path d="M16 16L26 7" stroke="#7dd3c0" stroke-width="1.4"/></svg>
+        <span>Dark Sky Systems</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="#top">Defense Teaming</a>
         <a href="#capabilities">Capabilities</a>
-        <a href="#services">Engineering Services</a>
-        <a href="#inquiry">Quote &amp; Deposit</a>
-        <a href="/shop/">Hardware Catalog</a>
+        <a href="#approach">Approach</a>
+        <a href="#company">Company</a>
+        <a href="#inquiry">Inquiry</a>
+        <a class="secondary" href="/shop/">Field Kits</a>
       </nav>
-      <a class="nav-cta" href="#inquiry" data-select-track="Defense Prime Teaming & Government Inquiry">Teaming &amp; Quotes</a>
+      <a class="btn btn-primary nav-cta" href="#inquiry">Program Inquiry</a>
     </div>
   </header>
 
   <main id="top">
-    <!-- SECTION 1: HERO — DEFENSE PRIME TEAMING & RAPID HARDWARE ENGINEERING -->
-    <section class="hero" id="teaming">
+    <section class="hero">
       <div class="wrap">
         <div class="hero-grid">
-          <div>
-            <div class="eyebrow">Defense Prime Teaming · Rapid Hardware Engineering</div>
-            <h1>Dark Sky Systems LLC — Defense Prime Teaming &amp; Rapid Hardware Engineering</h1>
-            <p class="hero-sub">
-              Parametric CAD, 4K engineering renders, and rapid hardware prototyping &amp; additive manufacturing from one in-house workflow, plus defense prime teaming as a SAM.gov Active small business partner for maritime and tactical hardware engineering, mechanical packaging, and rapid prototyping.
-            </p>
-            <ul class="hero-offers" aria-label="Engineering services and registration">
-              <li><a href="#services"><strong>$1,500</strong>Parametric CAD Sprints</a></li>
-              <li><a href="#services"><strong>$350 / $600</strong>4K Engineering Renders</a></li>
-              <li><a href="#services"><strong>$130+</strong>Rapid Hardware Prototyping &amp; Additive Manufacturing</a></li>
-              <li><strong>SAM.gov Active</strong>UEI WG1JEKC2B5B6 · CAGE 251P3</li>
-            </ul>
+          <div class="hero-copy">
+            <div class="eyebrow">Defense Technology · Tactical Systems Engineering</div>
+            <h1>Engineered for the edge.<span>Built for the mission.</span></h1>
+            <p class="hero-sub">Dark Sky Systems LLC designs tactical unmanned systems, passive receive-only RF sensing for dismounted airspace awareness, and rapid hardware engineering for U.S. defense primes, integrators, and government programs.</p>
             <div class="cta-row">
-              <a class="btn btn-primary" href="#inquiry" data-select-track="Defense Prime Teaming & Government Inquiry">Defense Prime Teaming &amp; Gov Inquiry</a>
-              <a class="btn btn-secondary" href="#services">Paid CAD, 4K Renders &amp; Prototyping</a>
+              <a class="btn btn-primary" href="#inquiry" data-select-track="Defense Prime Teaming & Government Program">Program &amp; Teaming Inquiry</a>
+              <a class="btn btn-ghost" href="#inquiry" data-select-track="Rapid Hardware Engineering / RFQ">Engineering RFQ</a>
             </div>
           </div>
 
-<aside class="cap-card" aria-label="Active capabilities and credentials">
-            <div class="cap-head">
-              <h2>Active Capabilities &amp; Credentials</h2>
-              <span class="sam-pill">SAM.gov Active</span>
+          <div class="hero-visual" aria-hidden="true">
+            <svg class="motif" viewBox="0 0 460 460" role="img" aria-label="">
+              <defs>
+                <radialGradient id="sweep" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#7dd3c0" stop-opacity="0.22"/>
+                  <stop offset="100%" stop-color="#7dd3c0" stop-opacity="0"/>
+                </radialGradient>
+                <clipPath id="disc"><circle cx="230" cy="230" r="196"/></clipPath>
+              </defs>
+              <circle cx="230" cy="230" r="214" fill="none" stroke="#2a3542" stroke-width="1"/>
+              <circle cx="230" cy="230" r="196" fill="#080c11" stroke="#2a3542" stroke-width="1"/>
+              <g clip-path="url(#disc)">
+                <path d="M230 230 L230 34 A196 196 0 0 1 368 92 Z" fill="url(#sweep)"/>
+                <g fill="none" stroke="#1f3a38" stroke-width="1" opacity="0.9">
+                  <path d="M40 300 C 100 270, 140 310, 200 280 S 320 250, 420 290"/>
+                  <path d="M40 322 C 110 296, 150 336, 210 306 S 330 276, 420 314"/>
+                  <path d="M40 344 C 110 322, 160 360, 220 330 S 340 300, 420 338"/>
+                  <path d="M60 170 C 110 140, 160 180, 210 150 S 300 130, 340 160"/>
+                </g>
+              </g>
+              <circle cx="230" cy="230" r="147" fill="none" stroke="#1b232d" stroke-width="1"/>
+              <circle cx="230" cy="230" r="98" fill="none" stroke="#1b232d" stroke-width="1"/>
+              <circle cx="230" cy="230" r="49" fill="none" stroke="#1b232d" stroke-width="1"/>
+              <path d="M230 16v428M16 230h428" stroke="#1b232d" stroke-width="1"/>
+              <path d="M79 79l302 302M381 79L79 381" stroke="#141b23" stroke-width="1"/>
+              <g stroke="#64717e" stroke-width="1">
+                <path d="M230 16v12M230 432v12M16 230h12M432 230h12"/>
+                <path d="M337 45l-5 11M123 415l5-11M415 337l-11-5M45 123l11 5"/>
+                <path d="M123 45l5 11M337 415l-5-11M45 337l11-5M415 123l-11 5"/>
+              </g>
+              <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#64717e" letter-spacing="1.5">
+                <text x="230" y="12" text-anchor="middle">000</text>
+                <text x="452" y="234" text-anchor="end">090</text>
+                <text x="230" y="456" text-anchor="middle">180</text>
+                <text x="8" y="234">270</text>
+              </g>
+              <path d="M230 230L368 92" stroke="#7dd3c0" stroke-width="1.4"/>
+              <circle cx="230" cy="230" r="3" fill="#7dd3c0"/>
+              <g stroke="#7dd3c0" stroke-width="1.2" fill="none">
+                <path d="M296 170h10M301 165v10"/>
+                <circle cx="301" cy="170" r="8"/>
+              </g>
+              <g stroke="#93a0ad" stroke-width="1" fill="none" opacity="0.8">
+                <rect x="166" y="262" width="10" height="10"/>
+                <path d="M330 300l6 6M336 300l-6 6"/>
+              </g>
+              <g stroke="#2a3542" stroke-width="1" fill="none">
+                <path d="M20 20h22M20 20v22M440 20h-22M440 20v22M20 440h22M20 440v-22M440 440h-22M440 440v-22"/>
+              </g>
+            </svg>
+            <div class="telemetry">
+              <div>Mode<strong>Passive / RX</strong></div>
+              <div>Track<strong>ASTM F3411 RID</strong></div>
+              <div>Output<strong>ATAK / CoT</strong></div>
             </div>
-            <div class="cap-body">
-              <div class="cap-row"><span class="cap-k">Legal Entity</span><span class="cap-v"><strong>Dark Sky Systems LLC</strong> · trade name Dark Sky</span></div>
-              <div class="cap-row"><span class="cap-k">Registration</span><span class="cap-v">Texas LLC · SOS <strong>806750312</strong></span></div>
-              <div class="cap-row"><span class="cap-k">Federal IDs</span><span class="cap-v">UEI <strong>WG1JEKC2B5B6</strong> · CAGE <strong>251P3</strong></span></div>
-              <div class="cap-row"><span class="cap-k">Service Tiers</span><span class="cap-v">CAD sprints <strong>$1,500</strong> · 4K renders <strong>$350 / $600</strong> · prototyping <strong>$130+</strong></span></div>
-              <div class="cap-row"><span class="cap-k">Deliverables</span><span class="cap-v">STEP / STL CAD files · 4K PNG render masters · engineering packages</span></div>
-              <div class="cap-row"><span class="cap-k">Engagement</span><span class="cap-v">Signed SOW · 50% deposit, 50% on delivery · ACH, wire, or check</span></div>
-            </div>
-            <div class="cap-foot">
-              <a class="btn btn-primary" href="#inquiry" data-select-track="Defense Prime Teaming & Government Inquiry">Start a Teaming or Quote Inquiry</a>
-              <p class="cap-note">Technical capability briefings available under NDA or by direct inquiry.</p>
-            </div>
-          </aside>
+          </div>
         </div>
-
       </div>
     </section>
 
-    <!-- ENGINEERING DELIVERABLES & PROCESS -->
     <section class="block" id="capabilities">
       <div class="wrap">
         <div class="sec-head">
-          <div class="sec-kicker">Engineering Deliverables &amp; Process</div>
-          <h2>One Clear Path From Requirements to Engineering Deliverables</h2>
-          <p class="sec-desc">Every engagement starts with a written scope and a signed statement of work, so deliverables, formats, and timing are agreed before work begins.</p>
-        </div>
-        <div class="proc-grid">
-          <article class="proc">
-            <div class="proc-num">STEP 01 · SCOPE</div>
-            <h3>Inquiry &amp; Scope</h3>
-            <p>Send your requirements or existing CAD through the intake form. We confirm scope, deliverable formats, and target timeline in a written quote.</p>
-          </article>
-          <article class="proc">
-            <div class="proc-num">STEP 02 · AGREEMENT</div>
-            <h3>SOW &amp; 50% Deposit</h3>
-            <p>Work starts after SOW execution and receipt of the 50% deposit by ACH, wire, or check, payable to Dark Sky Systems LLC.</p>
-          </article>
-          <article class="proc">
-            <div class="proc-num">STEP 03 · ENGINEERING</div>
-            <h3>Design, Render &amp; Prototype Prep</h3>
-            <p>Parametric CAD, 4K engineering renders, and prototype preparation for custom enclosures, mounts, brackets, fixtures, and engineering-grade composite and polymer parts.</p>
-          </article>
-          <article class="proc">
-            <div class="proc-num">STEP 04 · DELIVERY</div>
-            <h3>Deliverables &amp; Balance</h3>
-            <p>Receive STEP / STL files, 4K PNG render masters, or engineering packages. The 50% balance is due on delivery.</p>
-          </article>
-        </div>
-        <div class="teaming-band">
+          <div class="sec-index">01 — Capabilities</div>
           <div>
-            <h3>Defense Prime Teaming &amp; Government Inquiry</h3>
-            <p>Dark Sky Systems LLC is a SAM.gov Active Texas small business (UEI WG1JEKC2B5B6 · CAGE 251P3) available as a teaming partner for maritime and tactical hardware engineering, parametric CAD, mechanical packaging, and rapid prototyping. Technical capability briefings are available under NDA or by direct inquiry.</p>
+            <h2>Three capability lines. One engineering team.</h2>
+            <p class="sec-desc">Mission-focused engineering across unmanned systems, passive sensing, and rapid hardware development, delivered with the discipline primes and program offices expect.</p>
           </div>
-          <a class="btn btn-primary" href="#inquiry" data-select-track="Defense Prime Teaming & Government Inquiry">Request a Teaming Briefing</a>
+        </div>
+        <div class="pillars">
+          <article class="pillar">
+            <div class="pillar-num">01 / Tactical Unmanned Systems</div>
+            <h3>Tactical Unmanned Systems</h3>
+            <p>Modular, man-portable multi-rotor ISR and non-kinetic payload architectures engineered for austere and maritime operations.</p>
+            <ul>
+              <li>Modular mission payloads</li>
+              <li>Non-kinetic architectures</li>
+              <li>Austere &amp; maritime operations</li>
+            </ul>
+            <a class="pillar-link" href="#inquiry" data-select-track="Tactical Unmanned Systems Inquiry">Inquire →</a>
+          </article>
+          <article class="pillar">
+            <div class="pillar-num">02 / Passive RF &amp; Airspace Awareness</div>
+            <h3>Passive RF &amp; Dismounted Airspace Awareness</h3>
+            <p>Zero-emission receive-only RF sensing, ASTM F3411 Broadcast Remote ID, and native ATAK / Cursor-on-Target (CoT) integration for dismounted and mobile teams.</p>
+            <ul>
+              <li>Receive-only, zero RF emissions</li>
+              <li>Broadcast Remote ID sensing</li>
+              <li>ATAK / CoT integration</li>
+            </ul>
+            <a class="pillar-link" href="#inquiry" data-select-track="Passive RF & ATAK Integration">Inquire →</a>
+          </article>
+          <article class="pillar">
+            <div class="pillar-num">03 / Hardware Engineering &amp; Teaming</div>
+            <h3>Rapid Hardware Engineering &amp; Prime Teaming</h3>
+            <p>In-house parametric CAD, photorealistic engineering visualization, and rapid additive hardware prototyping supporting U.S. defense primes, integrators, and government programs.</p>
+            <ul>
+              <li>Parametric CAD &amp; mechanical packaging</li>
+              <li>Engineering visualization</li>
+              <li>Additive prototyping</li>
+            </ul>
+            <a class="pillar-link" href="#inquiry" data-select-track="Rapid Hardware Engineering / RFQ">Request RFQ →</a>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 2: PAID ENGINEERING SERVICES (FAST CASH) -->
-    <section class="block" id="services">
+    <section class="block" id="approach">
       <div class="wrap">
         <div class="sec-head">
-          <div class="sec-kicker">Paid Engineering Services · One Parametric Source</div>
-          <h2>From Parametric CAD to 4K Renders &amp; Rapid Hardware Prototyping</h2>
-          <p class="sec-desc">Hardware teams lose time handing designs across separate CAD contractors, visualization studios, and print bureaus. Dark Sky Systems LLC runs all three steps from one parametric model — built on one consistent in-house workflow.</p>
-        </div>
-
-        <div class="compliance-note-bar">
-          <strong>Commercial Scope &amp; Clearance:</strong>
-          <span>Paid engineering services below are scoped strictly for <strong>commercial and civil non-C-UAS</strong> projects (no ITAR/EAR-controlled technical data, no C-UAS/EW/security systems, and no PE-stamped engineering).</span>
-        </div>
-
-        <div class="services-grid">
-          <!-- Service 1 -->
-          <article class="svc-card">
-            <div>
-              <div class="svc-tag">Pillar 01 · Digital Engineering</div>
-              <h3>Custom Parametric CAD Sprint</h3>
-              <div class="svc-price">$1,500 <span>/ standard sprint</span></div>
-              <ul class="svc-list">
-                <li>Parametric CAD built to regenerate cleanly when requirements or tolerances change.</li>
-                <li>Automated geometry interference, clearance, CG, and ±0.5 mm precision verification.</li>
-                <li>Reconciled BOM aligned to your architecture plus STEP and STL exports.</li>
-                <li>Ideal for brackets, housings, enclosures, fixtures, and mechanical assemblies.</li>
-              </ul>
-            </div>
-            <div>
-              <p class="svc-footnote">Digital deliverables only · 50% deposit on SOW execution, 50% on delivery via ACH, wire, or check.</p>
-              <a class="btn btn-primary" style="width: 100%;" href="#inquiry" data-select-track="Custom Parametric CAD Sprint ($1,500)">Scope a CAD Sprint</a>
-            </div>
-          </article>
-
-          <!-- Service 2 -->
-          <article class="svc-card">
-            <div>
-              <div class="svc-tag">Pillar 02 · Proposal &amp; Deck Visuals</div>
-              <h3>4K Photorealistic Engineering Renders</h3>
-              <div class="svc-price">$350 – $600 <span>/ pack</span></div>
-              <ul class="svc-list">
-                <li>Blender Cycles photorealistic renders up to 4K (3840 × 2160 PNG masters) from your CAD or ours.</li>
-                <li>Small Render ($350) or Full Render Pack ($600): deployed, folded, exploded, and cutaway views.</li>
-                <li>Consistent matte-finish lighting for proposal figures, investor decks, and product launches.</li>
-                <li>Fast turnaround — show the hardware before first-article fabrication begins.</li>
-              </ul>
-            </div>
-            <div>
-              <p class="svc-footnote">Digital image masters · 50% deposit on SOW execution, 50% on delivery via ACH, wire, or check.</p>
-              <a class="btn btn-primary" style="width: 100%;" href="#inquiry" data-select-track="4K Photorealistic Engineering Render Pack ($350–$600)">Request a 4K Render Pack</a>
-            </div>
-          </article>
-
-          <!-- Service 3 -->
-          <article class="svc-card">
-            <div>
-              <div class="svc-tag">Pillar 03 · Commercial · Non-C-UAS · Non-ITAR</div>
-              <h3>Rapid Hardware Prototyping &amp; Additive Manufacturing</h3>
-              <div class="svc-price">$130+ <span>commercial minimum</span></div>
-              <ul class="svc-list">
-                <li>Custom enclosures, mounts, brackets, fixtures, and engineering-grade composite and polymer parts.</li>
-                <li>Material examples include carbon-fiber nylon (PA6-CF) and flexible polymers (TPU 95A), prepared with printability audits.</li>
-                <li>Watertight mesh verification, bed fit, support planning, and plate manifests with mass &amp; print-time estimates.</li>
-                <li>Typical commercial tiers: $130+ minimum · $175 medium (~200 g) · $425 large (~600 g).</li>
-              </ul>
-            </div>
-            <div>
-              <p class="svc-footnote">Commercial / non-C-UAS / non-ITAR / non-Ch. 1702 scope only. Digital print-ready packages ship immediately; physical Texas deliveries follow standard commercial tax compliance.</p>
-              <a class="btn btn-primary" style="width: 100%;" href="#inquiry" data-select-track="Rapid Hardware Prototyping &amp; Additive Manufacturing ($130+ min)">Request Prototyping Quote</a>
-            </div>
-          </article>
-        </div>
-
-        <div class="bundle-bar">
+          <div class="sec-index">02 — Approach</div>
           <div>
-            <h4>Combined CAD + Rapid Hardware Prototyping Bundle — $1,675</h4>
-            <p>One parametric CAD sprint ($1,500) paired with a commercial medium additive-manufacturing prototype run ($175) — zero handoff drift from model to functional part.</p>
+            <h2>From requirement to fieldable hardware.</h2>
+            <p class="sec-desc">A structured engagement path for program offices, primes, and engineering teams.</p>
           </div>
-          <a class="btn btn-secondary" href="#inquiry" data-select-track="Combined CAD + Rapid Hardware Prototyping Bundle ($1,675)">Request Combined Bundle</a>
+        </div>
+        <div class="approach">
+          <div class="step"><div class="n">01</div><h3>Mission Requirement</h3><p>Define the operational need, constraints, and integration environment.</p></div>
+          <div class="step"><div class="n">02</div><h3>Architecture &amp; CAD</h3><p>Parametric design and mechanical packaging with traceable engineering documentation.</p></div>
+          <div class="step"><div class="n">03</div><h3>Prototype &amp; Integrate</h3><p>Rapid additive prototyping and integration with team systems such as ATAK.</p></div>
+          <div class="step"><div class="n">04</div><h3>Team &amp; Deliver</h3><p>Program teaming, capability briefings under NDA, and delivery of engineering packages.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 3: QUOTE & 50%-DEPOSIT INTAKE -->
+    <section class="block" id="company">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="sec-index">03 — Company</div>
+          <div>
+            <h2>Registered, U.S.-owned, ready to team.</h2>
+            <p class="sec-desc">Dark Sky Systems LLC is a Texas small business registered for federal work and available as a nontraditional defense partner.</p>
+          </div>
+        </div>
+        <div class="cred-grid">
+          <div class="cred-cell"><div class="k">Legal Entity</div><div class="v">Dark Sky Systems LLC</div><div class="s">Trade name: Dark Sky</div></div>
+          <div class="cred-cell"><div class="k">State Registration</div><div class="v">SOS 806750312</div><div class="s">Texas limited liability company</div></div>
+          <div class="cred-cell"><div class="k">SAM.gov</div><div class="v">Active</div><div class="s">UEI WG1JEKC2B5B6 · CAGE 251P3</div></div>
+          <div class="cred-cell"><div class="k">Ownership</div><div class="v">U.S.-owned</div><div class="s">Non-FCOC</div></div>
+        </div>
+      </div>
+    </section>
+
     <section class="block" id="inquiry">
       <div class="wrap">
         <div class="sec-head">
-          <div class="sec-kicker">Direct Intake · Fast Scoping</div>
-          <h2>Request a Quote, SOW, or Defense Teaming Brief</h2>
-          <p class="sec-desc">Complete the intake below to generate a structured quote or teaming brief ready to send directly to Dark Sky Systems LLC. Commercial engineering jobs start upon signed SOW and 50% deposit.</p>
+          <div class="sec-index">04 — Inquiry</div>
+          <div>
+            <h2>Program, teaming, and engineering inquiries.</h2>
+            <p class="sec-desc">Submit a structured inquiry to generate a brief you can copy or send directly to Dark Sky Systems LLC.</p>
+          </div>
         </div>
-
-        <div class="intake-grid">
-          <form class="intake-form" id="quoteForm">
+        <div class="inquiry-grid">
+          <form class="intake" id="quoteForm">
             <div class="form-row">
-              <div class="field">
-                <label for="qName">Your Name *</label>
-                <input id="qName" name="name" type="text" required placeholder="Jane Doe" />
-              </div>
-              <div class="field">
-                <label for="qOrg">Organization / Company *</label>
-                <input id="qOrg" name="org" type="text" required placeholder="Company, Prime, or Agency" />
-              </div>
+              <div class="field"><label for="qName">Name *</label><input id="qName" type="text" required autocomplete="name" /></div>
+              <div class="field"><label for="qOrg">Organization *</label><input id="qOrg" type="text" required autocomplete="organization" /></div>
             </div>
-
             <div class="form-row">
-              <div class="field">
-                <label for="qEmail">Work Email *</label>
-                <input id="qEmail" name="email" type="email" required placeholder="name@organization.com" />
-              </div>
+              <div class="field"><label for="qEmail">Email *</label><input id="qEmail" type="email" required autocomplete="email" /></div>
               <div class="field">
                 <label for="qTimeline">Target Timeline</label>
-                <select id="qTimeline" name="timeline">
-                  <option value="Immediate (this week)">Immediate (this week)</option>
-                  <option value="1–2 weeks">1–2 weeks</option>
-                  <option value="Within 30 days">Within 30 days</option>
-                  <option value="Program / Phase II planning">Program / Phase II planning</option>
+                <select id="qTimeline">
+                  <option>Immediate</option>
+                  <option>Within 30 days</option>
+                  <option>This quarter</option>
+                  <option>Program planning</option>
                 </select>
               </div>
             </div>
-
             <div class="field">
               <label for="qTrack">Inquiry Track *</label>
-              <select id="qTrack" name="track" required>
-                <option value="Defense Prime Teaming & Government Inquiry">Defense Prime Teaming &amp; Government Inquiry</option>
-                <option value="Custom Parametric CAD Sprint ($1,500)">Custom Parametric CAD Sprint ($1,500)</option>
-                <option value="4K Photorealistic Engineering Render Pack ($350–$600)">4K Photorealistic Engineering Render Pack ($350–$600)</option>
-                <option value="Rapid Hardware Prototyping &amp; Additive Manufacturing ($130+ min)">Rapid Hardware Prototyping &amp; Additive Manufacturing ($130+ min)</option>
-                <option value="Combined CAD + Rapid Hardware Prototyping Bundle ($1,675)">Combined CAD + Rapid Hardware Prototyping Bundle ($1,675)</option>
+              <select id="qTrack" required>
+                <option value="Defense Prime Teaming & Government Program">Defense Prime Teaming &amp; Government Program</option>
+                <option value="Tactical Unmanned Systems Inquiry">Tactical Unmanned Systems Inquiry</option>
+                <option value="Passive RF & ATAK Integration">Passive RF &amp; ATAK Integration</option>
+                <option value="Rapid Hardware Engineering / RFQ">Rapid Hardware Engineering / RFQ</option>
               </select>
             </div>
-
             <div class="field">
-              <label for="qScope">Project Scope, Deliverables &amp; Requirements *</label>
-              <textarea id="qScope" name="scope" required placeholder="Describe your requirements, CAD file format (if any), target views or part dimensions, or teaming objective..."></textarea>
+              <label for="qScope">Requirement, Scope &amp; Notes *</label>
+              <textarea id="qScope" required placeholder="Describe the program need, integration environment, or engineering scope."></textarea>
             </div>
+            <button class="btn btn-primary" type="submit">Generate Inquiry Brief</button>
 
-            <label class="check-row">
-              <input id="qConfirm" type="checkbox" required />
-              <span>I understand commercial engineering services are strictly commercial/civil non-C-UAS and non-ITAR, and paid services require a signed SOW plus 50% deposit via ACH, wire, or check before work starts.</span>
-            </label>
-
-            <button class="btn btn-primary" type="submit" style="width: 100%;">Generate Inquiry Brief &amp; Dispatch Link</button>
-
-            <div class="brief-output" id="briefOutput" aria-live="polite">
-              <h4>Inquiry Brief Ready — Copy or Send via Email</h4>
+            <div class="brief" id="briefOutput" aria-live="polite">
+              <h4>Inquiry Brief Ready</h4>
               <pre id="briefText"></pre>
               <div class="brief-actions">
                 <a class="btn btn-primary" id="mailtoBtn" href="#">Open Pre-Filled Email</a>
-                <button class="btn btn-secondary" type="button" id="copyBtn">Copy Inquiry Brief</button>
+                <button class="btn btn-ghost" type="button" id="copyBtn">Copy Brief</button>
               </div>
             </div>
           </form>
 
-          <aside class="terms-card">
-            <h3>Commercial Terms &amp; Payment Rail</h3>
-            <ul class="terms-list">
-              <li>
-                <strong>50% Deposit / 50% Balance</strong>
-                50% deposit is due upon SOW execution before work begins. The remaining 50% balance is due on delivery (Net 7 / Net 15).
-              </li>
-              <li>
-                <strong>ACH, Wire, or Check (Payable to Dark Sky Systems LLC)</strong>
-                Invoices are issued with verified Dark Sky Systems LLC banking instructions for ACH, wire, or check. Card checkout via Stripe is temporarily paused while payouts restore.
-              </li>
-              <li>
-                <strong>Clear Commercial Scope</strong>
-                Custom CAD, 4K Cycles rendering, and rapid hardware prototyping &amp; additive manufacturing cover commercial and civil non-C-UAS hardware only — zero ITAR/EAR-controlled technical data and zero Texas Ch. 1702 security services.
-              </li>
-              <li>
-                <strong>Defense Prime Teaming</strong>
-                Teaming inquiries are handled directly by Dark Sky Systems LLC leadership (SAM.gov Active · UEI WG1JEKC2B5B6 · CAGE 251P3). No prior government program awards are claimed.
-              </li>
-            </ul>
-            <div style="font-size: 12.8px; color: var(--text-dim); line-height: 1.5;">
-              Direct contacts:<br />
-              Services &amp; Quotes: <a href="mailto:sales@darksky.systems">sales@darksky.systems</a><br />
-              Defense Teaming &amp; Gov: <a href="mailto:tim@darksky.systems">tim@darksky.systems</a>
-            </div>
+          <aside class="aside">
+            <h3>Engagement</h3>
+            <dl>
+              <dt>Programs &amp; Teaming</dt>
+              <dd>Capability briefings for primes, integrators, and government program offices are available under NDA or by direct inquiry.</dd>
+              <dt>Engineering RFQ</dt>
+              <dd>Hardware engineering work is scoped in a written quote and statement of work.</dd>
+              <dt>Commercial Invoicing</dt>
+              <dd>Dark Sky Systems LLC invoices commercially and accepts payment by ACH, wire, or check.</dd>
+              <dt>Direct Contacts</dt>
+              <dd>Programs &amp; teaming: <a href="mailto:tim@darksky.systems">tim@darksky.systems</a><br />Engineering &amp; hardware: <a href="mailto:sales@darksky.systems">sales@darksky.systems</a></dd>
+            </dl>
           </aside>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Company & Compliance Footer -->
-  <footer class="site-footer">
+  <footer>
     <div class="wrap">
-      <div class="footer-grid">
+      <div class="foot-grid">
         <div>
           <h4>Dark Sky Systems LLC</h4>
-          <p style="margin: 0 0 10px; line-height: 1.55;">
-            Legal Entity: <strong>Dark Sky Systems LLC</strong> (Trade Name: <strong>Dark Sky</strong>)<br />
-            Texas Limited Liability Company · SOS File <strong>806750312</strong><br />
+          <p>
+            Legal entity: <strong>Dark Sky Systems LLC</strong> (trade name <strong>Dark Sky</strong>)<br />
+            Texas LLC · SOS <strong>806750312</strong><br />
             SAM.gov <strong>Active</strong> · UEI <strong>WG1JEKC2B5B6</strong> · CAGE <strong>251P3</strong><br />
-            U.S.-Owned Small Business · Nontraditional Defense Contractor
+            U.S.-owned, non-FCOC
           </p>
         </div>
         <div>
-          <h4>Primary Tracks</h4>
-          <ul class="footer-links">
-            <li><a href="#teaming">Defense Prime Teaming</a></li>
-            <li><a href="#capabilities">Engineering Deliverables &amp; Process</a></li>
-            <li><a href="#services">Parametric CAD &amp; Render Services</a></li>
-            <li><a href="#inquiry">Quote &amp; 50%-Deposit Intake</a></li>
+          <h4>Capabilities</h4>
+          <ul>
+            <li><a href="#capabilities">Tactical Unmanned Systems</a></li>
+            <li><a href="#capabilities">Passive RF &amp; Airspace Awareness</a></li>
+            <li><a href="#capabilities">Rapid Hardware Engineering</a></li>
+            <li><a href="#inquiry">Program / Teaming / RFQ Inquiry</a></li>
           </ul>
         </div>
         <div>
-          <h4>Hardware Catalog</h4>
-          <ul class="footer-links">
-            <li><a href="/shop/">Receive-Only Hardware Shop</a></li>
-            <li><a href="/products/esp32-remote-id-scanner/">Pocket Remote ID Receiver</a></li>
+          <h4>Field Kits</h4>
+          <ul>
+            <li><a href="/shop/">Receive-Only Field Kits</a></li>
             <li><a href="/faq/">FAQ</a></li>
             <li><a href="/about/">About</a></li>
           </ul>
         </div>
       </div>
-      <div class="footer-bottom">
+      <div class="foot-bottom">
         <span>© 2026 Dark Sky Systems LLC (trade name Dark Sky). All rights reserved.</span>
-        <span>All hardware receivers in /shop/ are receive-only.</span>
+        <span>Receive-only RF systems emit no RF. Non-kinetic unmanned systems.</span>
       </div>
     </div>
   </footer>
 
   <script>
     (function () {
-      // Pre-select inquiry track from CTA buttons
       var trackSelect = document.getElementById("qTrack");
       document.querySelectorAll("[data-select-track]").forEach(function (el) {
         el.addEventListener("click", function () {
           var val = el.getAttribute("data-select-track");
-          if (trackSelect && val) {
-            trackSelect.value = val;
-          }
+          if (trackSelect && val) { trackSelect.value = val; }
         });
       });
 
-      // Quote & 50%-Deposit Intake Brief Generator
       var form = document.getElementById("quoteForm");
       var briefOutput = document.getElementById("briefOutput");
       var briefText = document.getElementById("briefText");
@@ -1231,11 +486,10 @@
         var track = trackSelect.value;
         var scope = document.getElementById("qScope").value.trim();
 
-        var isTeaming = track.indexOf("Defense Prime Teaming") !== -1;
-        var toEmail = isTeaming ? "tim@darksky.systems" : "sales@darksky.systems";
+        var toPrograms = track.indexOf("Defense Prime Teaming") !== -1 || track.indexOf("Tactical Unmanned Systems") !== -1;
+        var toEmail = toPrograms ? "tim@darksky.systems" : "sales@darksky.systems";
         var subject = "[Dark Sky Systems LLC] " + track + " — " + org;
-
-        var lines = [
+        var body = [
           "DARK SKY SYSTEMS LLC — INQUIRY BRIEF",
           "====================================",
           "Track: " + track,
@@ -1244,15 +498,9 @@
           "Email: " + email,
           "Target Timeline: " + timeline,
           "",
-          "Scope & Requirements:",
-          scope,
-          "",
-          "Terms Acknowledged:",
-          isTeaming
-            ? "- Defense prime teaming / government inquiry (SAM.gov Active, UEI WG1JEKC2B5B6, CAGE 251P3)."
-            : "- Commercial / civil non-C-UAS, non-ITAR scope. 50% deposit due on SOW execution, 50% balance on delivery via ACH, wire, or check payable to Dark Sky Systems LLC."
-        ];
-        var body = lines.join("\n");
+          "Requirement / Scope:",
+          scope
+        ].join("\n");
         briefText.textContent = body;
         mailtoBtn.href = "mailto:" + toEmail + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
         mailtoBtn.textContent = "Email " + toEmail;
@@ -1264,8 +512,8 @@
         var text = briefText.textContent || "";
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(text).then(function () {
-            copyBtn.textContent = "Copied!";
-            setTimeout(function () { copyBtn.textContent = "Copy Inquiry Brief"; }, 2000);
+            copyBtn.textContent = "Copied";
+            setTimeout(function () { copyBtn.textContent = "Copy Brief"; }, 2000);
           });
         }
       });
