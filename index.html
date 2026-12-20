@@ -2,18 +2,18 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Dark Sky Systems LLC — Defense Technology &amp; Tactical Systems Engineering</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Dark Sky Systems LLC — Defense Technology & Tactical Systems Engineering</title>
   <meta name="description" content="Dark Sky Systems LLC (trade name Dark Sky): tactical unmanned systems, RF sensing for dismounted airspace awareness, and rapid hardware engineering for U.S. defense primes, integrators, and government programs. SAM.gov Active, UEI WG1JEKC2B5B6, CAGE 251P3." />
   <link rel="canonical" href="https://darksky.systems/" />
   <link rel="icon" href="/favicon.ico" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://darksky.systems/" />
   <meta property="og:site_name" content="Dark Sky Systems LLC" />
-  <meta property="og:title" content="Dark Sky Systems LLC — Defense Technology &amp; Tactical Systems Engineering" />
+  <meta property="og:title" content="Dark Sky Systems LLC — Defense Technology & Tactical Systems Engineering" />
   <meta property="og:description" content="Tactical unmanned systems, RF sensing and dismounted airspace awareness, and rapid hardware engineering. SAM.gov Active small business. Program, teaming, and RFQ inquiries welcome." />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Dark Sky Systems LLC — Defense Technology &amp; Tactical Systems Engineering" />
+  <meta name="twitter:title" content="Dark Sky Systems LLC — Defense Technology & Tactical Systems Engineering" />
   <meta name="twitter:description" content="Tactical unmanned systems, RF sensing and dismounted airspace awareness, and rapid hardware engineering for U.S. defense primes and government programs." />
   <style>
     :root {
@@ -32,10 +32,10 @@
       --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
     }
     *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; background: var(--bg); color: var(--text); font-family: var(--font); -webkit-font-smoothing: antialiased; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; background: var(--bg); color: var(--text); font-family: var(--font); -webkit-font-smoothing: antialiased; }
     body { margin: 0; line-height: 1.55; background: var(--bg); }
     a { color: inherit; text-decoration: none; }
-    .wrap { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
+    .wrap { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 24px; padding-left: max(24px, env(safe-area-inset-left)); padding-right: max(24px, env(safe-area-inset-right)); }
     .mono { font-family: var(--mono); }
 
     /* Credential bar */
@@ -97,7 +97,7 @@
     .pillar ul { margin: 4px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
     .pillar li { padding: 9px 0; border-bottom: 1px solid var(--line); font-family: var(--mono); font-size: 12px; letter-spacing: 0.04em; color: var(--muted); display: flex; gap: 10px; }
     .pillar li::before { content: "+"; color: var(--accent); }
-    .pillar .pillar-link { margin-top: auto; padding-top: 10px; font-family: var(--mono); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent-2); }
+    .pillar .pillar-link { margin-top: auto; padding-top: 10px; display: inline-flex; align-items: center; min-height: 44px; font-family: var(--mono); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent-2); }
     .pillar .pillar-link:hover { color: var(--accent); }
 
     /* Approach */
@@ -122,7 +122,7 @@
     .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
     .field { margin-bottom: 18px; }
     .field label { display: block; font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 7px; }
-    .field input, .field select, .field textarea { width: 100%; background: var(--panel); border: 1px solid var(--line-strong); border-radius: 0; padding: 12px 13px; color: var(--text); font-family: var(--font); font-size: 14.5px; outline: none; }
+    .field input, .field select, .field textarea { width: 100%; background: var(--panel); border: 1px solid var(--line-strong); border-radius: 0; padding: 12px 13px; color: var(--text); font-family: var(--font); font-size: 16px; outline: none; min-height: 46px; }
     .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--accent); }
     .field textarea { min-height: 130px; resize: vertical; }
     .aside { padding: 40px 0 48px 40px; }
@@ -142,7 +142,20 @@
     .foot-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 32px; padding: 48px 0 32px; border-bottom: 1px solid var(--line); }
     footer h4 { margin: 0 0 12px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
     footer p { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.7; }
-    footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: var(--muted); }
+    footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; font-size: 14px; color: var(--muted); }
+    footer ul a { display: inline-flex; align-items: center; min-height: 44px; }
+    .aside dd a { display: inline-flex; align-items: center; min-height: 44px; }
+    .btn { min-height: 44px; }
+    .brief-note { margin: 0 0 12px; font-size: 14px; color: var(--muted); }
+    .brief-note strong { color: var(--text); }
+    .brief-warn { display: none; margin: 0 0 12px; padding: 10px 12px; border: 1px solid #c9a24a; color: #e8d39a; font-size: 13.5px; }
+    .brief-warn.visible { display: block; }
+    .rfq-scope { margin-top: 18px; }
+    .rfq-scope h3 { margin-bottom: 8px; }
+    .rfq-scope ul { margin: 0 0 18px; padding: 0; list-style: none; }
+    .rfq-scope li { padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 14px; color: var(--muted); display: flex; gap: 10px; }
+    .rfq-scope li::before { content: "+"; color: var(--accent); font-family: var(--mono); }
+    .rfq-scope li strong { color: var(--text); font-weight: 600; }
     footer ul a:hover { color: var(--text); }
     .foot-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding: 20px 0 36px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.06em; color: var(--dim); }
 
@@ -159,8 +172,23 @@
     }
     @media (max-width: 720px) {
       .nav-links { display: none; }
+      .nav-inner { gap: 12px; }
+      .brand { white-space: nowrap; letter-spacing: 0.1em; gap: 8px; }
+      .brand svg { width: 22px; height: 22px; flex: none; }
+      .nav-cta { white-space: nowrap; min-height: 44px; padding: 10px; flex: none; letter-spacing: 0.06em; }
+      .cred-bar .wrap { padding-top: 6px; padding-bottom: 6px; }
+      .cred-items { font-size: 10.5px; }
+      .hero-copy { padding: 36px 0 32px; }
+      .hero-sub { margin-bottom: 24px; }
+      .cta-row .btn { flex: 1 1 auto; }
+      h1 { font-size: 32px; }
+      .hero-copy .cta-row { order: 1; margin-bottom: 26px; }
+      .hero-copy .hero-sub { order: 2; margin-bottom: 0; }
       .form-row { grid-template-columns: 1fr; }
-      .wrap { padding: 0 18px; }
+      .wrap { padding: 0 18px; padding-left: max(18px, env(safe-area-inset-left)); padding-right: max(18px, env(safe-area-inset-right)); }
+    }
+    @media (max-width: 400px) {
+      .cred-items span { padding: 0 8px; }
     }
   </style>
 </head>
@@ -203,10 +231,10 @@
         <div class="hero-grid">
           <div class="hero-copy">
             <div class="eyebrow">Defense Technology · Tactical Systems Engineering</div>
-            <h1>Engineered for the edge.<span>Built for the mission.</span></h1>
+            <h1>Defense Prime Teaming<span>& Rapid Hardware Engineering</span></h1>
             <p class="hero-sub">Dark Sky Systems LLC designs tactical unmanned systems, RF sensing for dismounted airspace awareness, and rapid hardware engineering for U.S. defense primes, integrators, and government programs.</p>
             <div class="cta-row">
-              <a class="btn btn-primary" href="#inquiry" data-select-track="Defense Prime Teaming & Government Program">Program &amp; Teaming Inquiry</a>
+              <a class="btn btn-primary" href="#inquiry" data-select-track="Defense Prime Teaming & Government Program">Program & Teaming Inquiry</a>
               <a class="btn btn-ghost" href="#inquiry" data-select-track="Rapid Hardware Engineering / RFQ">Engineering RFQ</a>
             </div>
           </div>
@@ -277,7 +305,7 @@
           <div class="sec-index">01 — Capabilities</div>
           <div>
             <h2>Three capability lines. One engineering team.</h2>
-            <p class="sec-desc">Mission-focused engineering across unmanned systems, RF sensing, and rapid hardware development, delivered with the discipline primes and program offices expect.</p>
+            <p class="sec-desc">Mission-focused engineering across unmanned systems, RF sensing, and rapid hardware development, with the discipline primes and program offices expect.</p>
           </div>
         </div>
         <div class="pillars">
@@ -288,13 +316,13 @@
             <ul>
               <li>Modular mission payloads</li>
               <li>Non-kinetic architectures</li>
-              <li>Austere &amp; maritime operations</li>
+              <li>Austere & maritime operations</li>
             </ul>
             <a class="pillar-link" href="#inquiry" data-select-track="Tactical Unmanned Systems Inquiry">Inquire →</a>
           </article>
           <article class="pillar">
-            <div class="pillar-num">02 / RF &amp; Airspace Awareness</div>
-            <h3>RF &amp; Dismounted Airspace Awareness</h3>
+            <div class="pillar-num">02 / RF & Airspace Awareness</div>
+            <h3>RF & Dismounted Airspace Awareness</h3>
             <p>RF sensing, ASTM F3411 Broadcast Remote ID, and native ATAK / Cursor-on-Target (CoT) integration for dismounted and mobile teams.</p>
             <ul>
               <li>RF sensing and Remote ID detection</li>
@@ -304,13 +332,14 @@
             <a class="pillar-link" href="#inquiry" data-select-track="RF & ATAK Integration">Inquire →</a>
           </article>
           <article class="pillar">
-            <div class="pillar-num">03 / Hardware Engineering &amp; Teaming</div>
-            <h3>Rapid Hardware Engineering &amp; Prime Teaming</h3>
-            <p>In-house parametric CAD, photorealistic engineering visualization, and rapid additive hardware prototyping supporting U.S. defense primes, integrators, and government programs.</p>
+            <div class="pillar-num">03 / Hardware Engineering & Teaming</div>
+            <h3>Rapid Hardware Prototyping & Additive Manufacturing</h3>
+            <p>In-house parametric CAD, photorealistic engineering visualization, and Rapid Hardware Prototyping & Additive Manufacturing for custom enclosures, mounts, brackets, fixtures, and engineering-grade composite and polymer parts, supporting U.S. defense primes, integrators, and government programs.</p>
             <ul>
-              <li>Parametric CAD &amp; mechanical packaging</li>
+              <li>Parametric CAD & mechanical packaging</li>
               <li>Engineering visualization</li>
-              <li>Additive prototyping</li>
+              <li>Enclosures, mounts, brackets & fixtures</li>
+              <li>STEP / STL files & first-article parts</li>
             </ul>
             <a class="pillar-link" href="#inquiry" data-select-track="Rapid Hardware Engineering / RFQ">Request RFQ →</a>
           </article>
@@ -329,9 +358,9 @@
         </div>
         <div class="approach">
           <div class="step"><div class="n">01</div><h3>Mission Requirement</h3><p>Define the operational need, constraints, and integration environment.</p></div>
-          <div class="step"><div class="n">02</div><h3>Architecture &amp; CAD</h3><p>Parametric design and mechanical packaging with traceable engineering documentation.</p></div>
-          <div class="step"><div class="n">03</div><h3>Prototype &amp; Integrate</h3><p>Rapid additive prototyping and integration with team systems such as ATAK.</p></div>
-          <div class="step"><div class="n">04</div><h3>Team &amp; Deliver</h3><p>Program teaming, capability briefings under NDA, and delivery of engineering packages.</p></div>
+          <div class="step"><div class="n">02</div><h3>Architecture & CAD</h3><p>Parametric design and mechanical packaging with traceable engineering documentation.</p></div>
+          <div class="step"><div class="n">03</div><h3>Prototype & Integrate</h3><p>Rapid additive prototyping and integration with team systems such as ATAK.</p></div>
+          <div class="step"><div class="n">04</div><h3>Team & Deliver</h3><p>Program teaming, capability briefings under NDA, and delivery of engineering packages.</p></div>
         </div>
       </div>
     </section>
@@ -342,7 +371,7 @@
           <div class="sec-index">03 — Company</div>
           <div>
             <h2>Registered, U.S.-owned, ready to team.</h2>
-            <p class="sec-desc">Dark Sky Systems LLC is a Texas small business registered for federal work and available as a nontraditional defense partner.</p>
+            <p class="sec-desc">Dark Sky Systems LLC, a Texas small business registered for federal work, teams with primes, integrators, and government program offices as a nontraditional defense partner.</p>
           </div>
         </div>
         <div class="cred-grid">
@@ -360,7 +389,7 @@
           <div class="sec-index">04 — Inquiry</div>
           <div>
             <h2>Program, teaming, and engineering inquiries.</h2>
-            <p class="sec-desc">Submit a structured inquiry to generate a brief you can copy or send directly to Dark Sky Systems LLC.</p>
+            <p class="sec-desc">Build a structured inquiry brief below, then email it to Dark Sky Systems LLC in one tap or copy it into your own email. Include drawings, CAD files, quantities, or solicitation references as attachments in that email.</p>
           </div>
         </div>
         <div class="inquiry-grid">
@@ -384,20 +413,22 @@
             <div class="field">
               <label for="qTrack">Inquiry Track *</label>
               <select id="qTrack" required>
-                <option value="Defense Prime Teaming & Government Program">Defense Prime Teaming &amp; Government Program</option>
+                <option value="Defense Prime Teaming & Government Program">Defense Prime Teaming & Government Program</option>
                 <option value="Tactical Unmanned Systems Inquiry">Tactical Unmanned Systems Inquiry</option>
-                <option value="RF & ATAK Integration">RF &amp; ATAK Integration</option>
+                <option value="RF & ATAK Integration">RF & ATAK Integration</option>
                 <option value="Rapid Hardware Engineering / RFQ">Rapid Hardware Engineering / RFQ</option>
               </select>
             </div>
             <div class="field">
-              <label for="qScope">Requirement, Scope &amp; Notes *</label>
-              <textarea id="qScope" required placeholder="Describe the program need, integration environment, or engineering scope."></textarea>
+              <label for="qScope">Requirement, Scope & Notes *</label>
+              <textarea id="qScope" required placeholder="Program or teaming need, or RFQ scope: part type (enclosure, mount, bracket, fixture), material, quantity, required deliverables (STEP/STL, renders, first-article parts), and integration environment."></textarea>
             </div>
             <button class="btn btn-primary" type="submit">Generate Inquiry Brief</button>
 
             <div class="brief" id="briefOutput" aria-live="polite">
-              <h4>Inquiry Brief Ready</h4>
+              <h4>Brief generated. Not sent yet.</h4>
+              <p class="brief-note" id="briefNote"></p>
+              <p class="brief-warn" id="briefWarn">Your scope is long. Some mobile mail apps shorten long pre-filled emails. Use <strong>Copy Brief</strong>, then paste it into a new email to the address above.</p>
               <pre id="briefText"></pre>
               <div class="brief-actions">
                 <a class="btn btn-primary" id="mailtoBtn" href="#">Open Pre-Filled Email</a>
@@ -409,15 +440,26 @@
           <aside class="aside">
             <h3>Engagement</h3>
             <dl>
-              <dt>Programs &amp; Teaming</dt>
-              <dd>Capability briefings for primes, integrators, and government program offices are available under NDA or by direct inquiry.</dd>
+              <dt>Programs & Teaming</dt>
+              <dd>Dark Sky Systems LLC briefs primes, integrators, and government program offices under NDA or by direct inquiry.</dd>
               <dt>Engineering RFQ</dt>
-              <dd>Hardware engineering work is scoped in a written quote and statement of work.</dd>
+              <dd>Dark Sky Systems LLC scopes each hardware engineering request in a written quote and statement of work.</dd>
+              <dt>RFQ Process</dt>
+              <dd>Send the scope and any drawings. Dark Sky Systems LLC replies by email with clarifying questions or a written quote and statement of work.</dd>
               <dt>Commercial Invoicing</dt>
               <dd>Dark Sky Systems LLC invoices commercially and accepts payment by ACH, wire, or check.</dd>
               <dt>Direct Contacts</dt>
-              <dd>Programs &amp; teaming: <a href="mailto:tim@darksky.systems">tim@darksky.systems</a><br />Engineering &amp; hardware: <a href="mailto:sales@darksky.systems">sales@darksky.systems</a></dd>
+              <dd>Programs & teaming: <a href="mailto:tim@darksky.systems">tim@darksky.systems</a><br />Engineering & hardware: <a href="mailto:sales@darksky.systems">sales@darksky.systems</a></dd>
             </dl>
+            <div class="rfq-scope">
+              <h3>Rapid Hardware Prototyping & Additive Manufacturing</h3>
+              <ul>
+                <li><span><strong>Scope:</strong> custom enclosures, mounts, brackets, fixtures, and engineering-grade composite and polymer parts, such as carbon-fiber nylon and flexible polymers.</span></li>
+                <li><span><strong>Deliverables:</strong> parametric CAD, STEP and STL files, 4K engineering renders, and first-article prototype parts.</span></li>
+                <li><span><strong>Work type:</strong> commercial hardware engineering and prototyping.</span></li>
+                <li><span><strong>To quote:</strong> part type, material, quantity, deliverables, and target timeline.</span></li>
+              </ul>
+            </div>
           </aside>
         </div>
       </div>
@@ -440,7 +482,7 @@
           <h4>Capabilities</h4>
           <ul>
             <li><a href="#capabilities">Tactical Unmanned Systems</a></li>
-            <li><a href="#capabilities">RF &amp; Airspace Awareness</a></li>
+            <li><a href="#capabilities">RF & Airspace Awareness</a></li>
             <li><a href="#capabilities">Rapid Hardware Engineering</a></li>
             <li><a href="#inquiry">Program / Teaming / RFQ Inquiry</a></li>
           </ul>
@@ -504,17 +546,51 @@
         briefText.textContent = body;
         mailtoBtn.href = "mailto:" + toEmail + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
         mailtoBtn.textContent = "Email " + toEmail;
+        document.getElementById("briefNote").textContent = "Nothing has been sent yet. Tap \u201cEmail " + toEmail + "\u201d to open your mail app with this brief filled in, then press Send. You can also copy the brief and send it from any email account.";
+        document.getElementById("briefWarn").classList.toggle("visible", mailtoBtn.href.length > 1800);
         briefOutput.classList.add("visible");
         briefOutput.scrollIntoView({ behavior: "smooth", block: "nearest" });
       });
 
+      function flashCopy(label) {
+        copyBtn.textContent = label;
+        setTimeout(function () { copyBtn.textContent = "Copy Brief"; }, 2500);
+      }
+      function legacyCopy(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.top = "0";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+        var ok = false;
+        try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+        document.body.removeChild(ta);
+        return ok;
+      }
+      function selectBrief() {
+        try {
+          var range = document.createRange();
+          range.selectNodeContents(briefText);
+          var sel = window.getSelection();
+          sel.removeAllRanges();
+          sel.addRange(range);
+        } catch (err) {}
+      }
       copyBtn.addEventListener("click", function () {
         var text = briefText.textContent || "";
+        function fallback() {
+          if (legacyCopy(text)) { flashCopy("Copied"); }
+          else { selectBrief(); flashCopy("Brief selected: use Copy"); }
+        }
         if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(text).then(function () {
-            copyBtn.textContent = "Copied";
-            setTimeout(function () { copyBtn.textContent = "Copy Brief"; }, 2000);
-          });
+          navigator.clipboard.writeText(text).then(function () { flashCopy("Copied"); }, fallback);
+        } else {
+          fallback();
         }
       });
     })();
