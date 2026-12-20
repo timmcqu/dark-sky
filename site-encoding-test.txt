@@ -1,0 +1,4 @@
+A & B
+C &amp; D
+E &#38;amp; F
+G < H
