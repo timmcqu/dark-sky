@@ -1,0 +1,6 @@
+P1 raw: A & B
+P2 amp: C &amp; D
+P3 ampamp: E &amp;amp; F
+P4 num: G &#38; H
+P5 hex: I &#x27; J
+P6 lt: K &lt; L
